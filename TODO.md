@@ -1,6 +1,6 @@
 ### Next
 
-* 
+* Deal with https://github.com/myitcv/gopherjs/wiki/General-design#intrinsic-components when we have a solution to https://github.com/gopherjs/gopherjs/issues/236
 
 ### MaybeNext
 
