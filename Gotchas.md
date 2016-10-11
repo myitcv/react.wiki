@@ -1,4 +1,4 @@
-### `SetState(...)`
+### `SetState(...)` does not merge
 
 [`setState` in ReactJS](https://facebook.github.io/react/docs/component-api.html#setstate) is defined as follows:
 
