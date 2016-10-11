@@ -25,3 +25,4 @@ This will clearly require some sort of code generation based on some higher-orde
 ### Bucket list
 
 * Whether to automatically `PureRender` for components whose corresponding state and props values are [comparable](https://golang.org/ref/spec#Comparison_operators)
+* Follow up with [neelance](https://github.com/neelance) about a different API for the `gopherjs/react` package that unifies state and props
