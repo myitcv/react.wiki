@@ -21,3 +21,7 @@ type PProps struct {
 ```
 
 This will clearly require some sort of code generation based on some higher-order definition of the props for each component.
+
+### Bucket list
+
+* Whether to automatically `PureRender` for components whose corresponding state and props values are [comparable](https://golang.org/ref/spec#Comparison_operators)
