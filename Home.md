@@ -8,6 +8,8 @@
 * Basically working with simple examples
 * Code-generator currently does not exist; you need to do stuff by hand
 
+Please [raise issues](https://github.com/myitcv/gopherjs/issues) if you find problems
+
 ### Links
 
 For consumers of the package:
