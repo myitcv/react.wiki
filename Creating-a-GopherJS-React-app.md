@@ -104,10 +104,4 @@ You can now optionally implement:
 * `GetInitialState() ...` (requires hand-spun "generated" code, see `gen_*.go` files)
 * `ComponentWillUnmount()`
 
-See the examples for instances of these methods:
-
-* [`HelloMessage`](https://github.com/myitcv/gopherjs/blob/master/react/examples/hellomessage/hello_message.go)
-* [`Timer`](https://github.com/myitcv/gopherjs/blob/master/react/examples/timer/timer.go)
-* [`TodoApp`](https://github.com/myitcv/gopherjs/blob/master/react/examples/todoapp/todo_app.go)
-* [`MarkdownEditor`](https://github.com/myitcv/gopherjs/blob/master/react/examples/markdowneditor/markdown_editor.go)
-* The [`Examples`](https://github.com/myitcv/gopherjs/blob/master/react/examples/examples.go) container component
+See the [various examples](https://github.com/myitcv/gopherjs/wiki/Examples) for instances of these methods
