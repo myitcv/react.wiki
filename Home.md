@@ -13,7 +13,6 @@ For consumers of the package:
 
 * [Creating a GopherJS React app](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app)
 * [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas)
-* 
 
 For developers of this package:
 
