@@ -2,7 +2,7 @@
 
 _TBD - need a way to `init` a GopherJS React project_
 
-For now, copy/paste/hack 
+For now, copy/paste/hack [the examples](https://github.com/myitcv/gopherjs/tree/master/react/examples) application.
 
 ### Writing components
 
