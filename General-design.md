@@ -1,3 +1,7 @@
+### General
+
+* Move away from requiring `react.BlessElement`
+
 ### PureRender
 
 Whether to automatically `PureRender` for components whose corresponding state and props values are [comparable](https://golang.org/ref/spec#Comparison_operators)
