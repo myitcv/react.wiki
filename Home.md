@@ -18,4 +18,5 @@ For consumers of the package:
 For developers of this package:
 
 * [General design](https://github.com/myitcv/gopherjs/wiki/General-design) - random thoughts about the design of this package
+* [Code generator design](https://github.com/myitcv/gopherjs/wiki/Code-generator-design) - brainstorming the workings of the code generation step
 * [TODO](https://github.com/myitcv/gopherjs/wiki/TODO) - a rough list of things to work on next
