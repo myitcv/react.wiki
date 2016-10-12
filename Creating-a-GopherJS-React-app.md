@@ -1,14 +1,14 @@
-### Init
-
-_TBD - need a way to `init` a GopherJS React project_
+### Creating a new GopherJS React app
 
 For now, copy/paste/hack [the examples](https://github.com/myitcv/gopherjs/tree/master/react/examples) application.
 
+_**TODO** - need a way to `init` a GopherJS React project_
+
 ### Writing components
 
-_**TODO:** parts of this process are manual right now; [code-generation](https://github.com/myitcv/gopherjs/wiki/Code-generator-design) will slot in here_
+_**TODO** - parts of this process are manual right now; [code-generation](https://github.com/myitcv/gopherjs/wiki/Code-generator-design) will slot in here_
 
-The basic process, assuming we want to create a variant on the `HelloMessage` component, is as follows:
+Let's assume we want to create a variant on the `HelloMessage` component:
 
 ```go
 // File: hello_message.go
