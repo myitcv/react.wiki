@@ -1,3 +1,7 @@
+### Design
+
+TBD - include some notes on overall design/approach, plus a diagram or two
+
 ### Assumptions
 
 * Components are identified by the code generator as types with an anonymous embedded `react.ComponentDef` field
