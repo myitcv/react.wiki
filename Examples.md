@@ -1,1 +1,33 @@
-Examples
+A fully-working GopherJS React application can be found [here](https://github.com/myitcv/gopherjs/tree/master/react/examples)
+
+### Live version
+
+I will try to maintain a live version `@master` of these examples [here](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/)
+
+### Get it working locallly
+
+Requires:
+
+* A working [Go 1.7.x](https://golang.org/dl/) installation
+* [GopherJS](https://github.com/gopherjs/gopherjs)
+* [NodeJS](https://nodejs.org/en/) (tested with v6.6.0)
+
+```
+go get -u github.com/myitcv/gopherjs/react/example
+cd $GOPATH/src/github.com/myitcv/gopherjs/react/example
+npm install
+gopherjs serve -w
+```
+
+Now navigate to [http://localhost:8080](http://localhost:8080)
+
+### More details
+
+The components defined as part of this correspond (quite closely) to the [React homepage examples](https://facebook.github.io/react/):
+
+* [`HelloMessage`](https://github.com/myitcv/gopherjs/blob/master/react/examples/hellomessage/hello_message.go)
+* [`Timer`](https://github.com/myitcv/gopherjs/blob/master/react/examples/timer/timer.go)
+* [`TodoApp`](https://github.com/myitcv/gopherjs/blob/master/react/examples/todoapp/todo_app.go)
+* [`MarkdownEditor`](https://github.com/myitcv/gopherjs/blob/master/react/examples/markdowneditor/markdown_editor.go)
+
+The [`Examples`](https://github.com/myitcv/gopherjs/blob/master/react/examples/examples.go) container component is a simple wrapper for showcasing the above examples.
