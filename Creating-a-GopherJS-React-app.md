@@ -33,3 +33,4 @@ For examples see:
 * [`Timer`](https://github.com/myitcv/gopherjs/blob/master/react/examples/timer/timer.go)
 * [`TodoApp`](https://github.com/myitcv/gopherjs/blob/master/react/examples/todoapp/todo_app.go)
 * [`MarkdownEditor`](https://github.com/myitcv/gopherjs/blob/master/react/examples/markdowneditor/markdown_editor.go)
+* The [`Examples`](https://github.com/myitcv/gopherjs/blob/master/react/examples/examples.go) container component
