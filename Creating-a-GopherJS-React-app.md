@@ -6,7 +6,7 @@ For now, copy/paste/hack [the examples](https://github.com/myitcv/gopherjs/tree/
 
 ### Writing components
 
-_**TODO:** this is manual at the moment; [code-generation](https://github.com/myitcv/gopherjs/wiki/Code-generator-design) will slot in here_
+_**TODO:** parts of this process are manual right now; [code-generation](https://github.com/myitcv/gopherjs/wiki/Code-generator-design) will slot in here_
 
 The basic process, assuming we want to create a variant on the `HelloMessage` component:
 
