@@ -1,6 +1,8 @@
 ### Next
 
 * Better document the examples in code
+* Ensure `godoc` output looks sensible and is useful
+* `vet` and `lint` the code
 * Solve various bugs:
   * `Timer` example blows up when we `http.Get` our Go source code for the examples
   * `Timer` example blows up when clicking different tab in `Examples` component
