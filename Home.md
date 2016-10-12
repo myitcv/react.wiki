@@ -20,3 +20,9 @@ For developers of this package:
 * [General design](https://github.com/myitcv/gopherjs/wiki/General-design) - random thoughts about the design of this package
 * [Code generator design](https://github.com/myitcv/gopherjs/wiki/Code-generator-design) - brainstorming the workings of the code generation step
 * [TODO](https://github.com/myitcv/gopherjs/wiki/TODO) - a rough list of things to work on next
+
+With thanks to the following for their previous work on GopherJS and related projects:
+
+* [neelance](https://github.com/neelance)
+* [shurcooL](https://github.com/shurcooL)
+* [dominikh](https://github.com/dominikh)
