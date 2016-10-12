@@ -29,3 +29,8 @@ The components defined as part of this correspond (quite closely) to the [React 
 * [`MarkdownEditor`](https://github.com/myitcv/gopherjs/blob/master/react/examples/markdowneditor/markdown_editor.go)
 
 The [`Examples`](https://github.com/myitcv/gopherjs/blob/master/react/examples/examples.go) container component is a simple wrapper for showcasing the above examples.
+
+
+### Creating a GopherJS React application
+
+See [here](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app)
