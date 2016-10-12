@@ -11,6 +11,7 @@ An experimental set of bindings/tools to use [React](https://facebook.github.io/
 
 For consumers of the package:
 
+* [Example components](https://github.com/myitcv/gopherjs/wiki/Examples)
 * [Creating a GopherJS React app](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app)
 * [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas)
 
