@@ -8,7 +8,7 @@ For now, copy/paste/hack [the examples](https://github.com/myitcv/gopherjs/tree/
 
 _**TODO:** parts of this process are manual right now; [code-generation](https://github.com/myitcv/gopherjs/wiki/Code-generator-design) will slot in here_
 
-The basic process, assuming we want to create a variant on the `HelloMessage` component:
+The basic process, assuming we want to create a variant on the `HelloMessage` component, is as follows:
 
 ```go
 // File: hello_message.go
