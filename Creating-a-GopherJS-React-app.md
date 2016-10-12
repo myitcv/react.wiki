@@ -8,25 +8,68 @@ For now, copy/paste/hack [the examples](https://github.com/myitcv/gopherjs/tree/
 
 _**TODO:** this is manual at the moment; [code-generation](https://github.com/myitcv/gopherjs/wiki/Code-generator-design) will slot in here_
 
-The basic process:
+The basic process, assuming we want to create a variant on the `HelloMessage` component:
 
 ```go
-// 1. Declare a type that has (at least) an anonymous embedded react.ComponentDef 
+// File: hello_message.go
+
+// Step 1
+// Declare a type that has (at least) an anonymous embedded react.ComponentDef 
 // (it can have other fields)
+
 type HelloMessageDef struct {
-	ComponentDef
+	react.ComponentDef
 }
 
-// 2. Optionally declare a props type
+// Step 2
+// Optionally declare a props type
+
 type HelloMessageProps struct {
 	Name string
 }
 
-// 3. Optionally declare a state type
+// Step 3
+// Optionally declare a state type
+
 type HelloMessageState struct {
 	count int
 }
+
+// Step 4
+// Declare a function to create instances of the component. If your component
+// requires props to be specified, add this to the function signature. If the 
+// props are optional, use a props pointer type.
+//  
+// This function also needs to make a call to react.BlessElement
+
+func HelloMessage(p HelloMessageProps) *HelloMessageDef {
+	res := &HelloMessageDef{}
+
+	react.BlessElement(res, p)
+
+	return res
+}
+
+// Step 5
+// Define a Render method on the component's pointer type
+
+func (r *HelloMessageDef) Render() Element {
+	return Div(nil,
+		S("Hello "+r.Props().Name),
+	)
+}
 ```
+
+Now we need to do some work by hand that will ultimately be handled by a code generator
+
+```go
+// hand-spun code
+```
+
+Optionally implement:
+
+* `ComponentWillMount()`
+
 
 For examples see:
 
