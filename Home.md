@@ -5,7 +5,7 @@
 ### Current state
 
 * Experimental; API surface will change
-* Working with simple examples
+* Basically working with simple examples
 * Code-generator currently does not exist; you need to do stuff by hand
 
 ### Links
