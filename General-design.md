@@ -1,3 +1,8 @@
+### PureRender
+
+Whether to automatically `PureRender` for components whose corresponding state and props values are [comparable](https://golang.org/ref/spec#Comparison_operators)
+
+
 ### Intrinsic components
 
 Assuming there is some conclusion to https://github.com/gopherjs/gopherjs/issues/236, we can do away with the existing helper-functions, e.g. `PProps`, rename the types, e.g. `PPropsDef -> PProps`, and use the types directly:
@@ -22,7 +27,6 @@ type PProps struct {
 
 This will clearly require some sort of code generation based on some higher-order definition of the props for each component.
 
-### Bucket list
+### Unified state
 
-* Whether to automatically `PureRender` for components whose corresponding state and props values are [comparable](https://golang.org/ref/spec#Comparison_operators)
-* Follow up with [neelance](https://github.com/neelance) about a different API for the `gopherjs/react` package that unifies state and props
+Follow up with [neelance](https://github.com/neelance) about a different API for the `gopherjs/react` package that unifies state and props
