@@ -1,5 +1,6 @@
 ### Next
 
+* Better document the examples in code
 * Solve various bugs:
   * `Timer` example blows up when we `http.Get` our Go source code for the examples
   * `Timer` example blows up when clicking different tab in `Examples` component
