@@ -63,15 +63,48 @@ func (r *HelloMessageDef) Render() Element {
 Now we need to do some work by hand that will ultimately be handled by a code generator
 
 ```go
-// hand-spun code
+// File: gen_hello_message.go
+
+// this is written by hand for now
+
+// Step 6
+// If you defined a props type, write a type-specific version of the 
+// `Props` method on the component's pointer type receiver
+
+func (p *HelloMessageDef) Props() HelloMessageProps {
+	uprops := p.ComponentDef.Props()
+	return uprops.(HelloMessageProps)
+}
+
+// Step 7
+// If you defined a state type, define type-specific `SetState` and `State`
+// methods, and make your state type implement the `react.State` interface
+// with a non-pointer receiver
+
+func (p *HelloMessageDef) SetState(s HelloMessageState) {
+	p.ComponentDef.SetState(s)
+}
+
+func (p *HelloMessageDef) State() HelloMessageState {
+	return p.ComponentDef.State().(HelloMessageState)
+}
+
+var _ react.State = HelloMessageState{}
+
+func (p HelloMessageState) IsState() {}
 ```
 
-Optionally implement:
+At this point you should be good to go.
+
+You can now optionally implement:
 
 * `ComponentWillMount()`
+* `ComponentDidMount()`
+* `ComponentWillReceiveProps(...)` (requires hand-spun "generated" code, see `gen_*.go` files)
+* `GetInitialState() ...` (requires hand-spun "generated" code, see `gen_*.go` files)
+* `ComponentWillUnmount()`
 
-
-For examples see:
+See the examples for instances of these methods:
 
 * [`HelloMessage`](https://github.com/myitcv/gopherjs/blob/master/react/examples/hellomessage/hello_message.go)
 * [`Timer`](https://github.com/myitcv/gopherjs/blob/master/react/examples/timer/timer.go)
