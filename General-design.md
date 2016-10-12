@@ -1,4 +1,8 @@
-See also the points about [code generator design](https://github.com/myitcv/gopherjs/wiki/Code-generator-design)
+### Code generation
+
+The general approach being proposed is that components will be declared by the developer, followed by some element of code generation to do the grunt work of helper-method generation etc. More details to follow
+
+See the wiki for [code generator design](https://github.com/myitcv/gopherjs/wiki/Code-generator-design)
 
 ### PureRender
 
