@@ -1,8 +1,6 @@
-A fully-working GopherJS React application can be found [here](https://github.com/myitcv/gopherjs/tree/master/react/examples)
+A fully-working GopherJS React application can be found [here](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/), the source of which can be found [here](https://github.com/myitcv/gopherjs/tree/master/react/examples)
 
-### Live example
-
-I will try to maintain a live version `@master` of these examples [here](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/)
+_I will try to maintain the live version `@master` of these examples _
 
 ### Get it working locallly
 
