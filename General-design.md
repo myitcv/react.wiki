@@ -1,6 +1,4 @@
-### General
-
-* Move away from requiring `react.BlessElement`; very related to [code generator design](https://github.com/myitcv/gopherjs/wiki/Code-generator-design)
+See also the points about [code generator design](https://github.com/myitcv/gopherjs/wiki/Code-generator-design)
 
 ### PureRender
 
