@@ -11,7 +11,8 @@ _**TODO:** this is manual at the moment; [code-generation](https://github.com/my
 The basic process:
 
 ```go
-// 1. Declare a type that has an anonymous embedded react.ComponentDef (it can have other fields)
+// 1. Declare a type that has (at least) an anonymous embedded react.ComponentDef 
+// (it can have other fields)
 type HelloMessageDef struct {
 	ComponentDef
 }
