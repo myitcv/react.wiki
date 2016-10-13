@@ -17,6 +17,7 @@ For consumers of the package:
 * [Examples](https://github.com/myitcv/gopherjs/wiki/Examples)
 * [Creating a GopherJS React app](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app)
 * [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas)
+* [Comparison with existing GopherJS React bindings](https://github.com/myitcv/gopherjs/wiki/Comparison-with-existing-GopherJS-React-bindings)
 
 For developers of this package:
 
