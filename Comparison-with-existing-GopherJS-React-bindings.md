@@ -1,5 +1,9 @@
 _To follow - a comparison with other GopherJS React bindings_
 
+### [`github.com/gopherjs/vecty`](https://github.com/gopherjs/vecty)
+
+Although not a React binding....
+
 ### [`github.com/bep/gr`](https://github.com/bep/gr)
 
 * To follow
