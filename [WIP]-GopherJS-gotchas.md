@@ -4,3 +4,4 @@ A page to capture GopherJS Gotchas when developing `github.com/myitcv/gopherjs/r
 * Need to document when to use a `*js.Object` struct vs not
 * Internalisation of `*js.Object` struct field values should reflect zero values per [this comment](https://github.com/gopherjs/gopherjs/issues/236#issuecomment-252469404)
 * Provide examples of when to use certain types, when not
+* When would it ever make sense to have two "sides" to a `*js.Object`-struct?
