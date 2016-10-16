@@ -4,6 +4,24 @@ The general approach being proposed is that components will be declared by the d
 
 See the wiki for [code generator design](https://github.com/myitcv/gopherjs/wiki/Code-generator-design)
 
+### Naming convention
+
+What naming convention should we use for packages, types and functions?
+
+We need to consider intrinsic components and user-defined components (the answers may be different)
+
+```go
+// ********
+// Option 1
+
+// github.com/myitcv/gopherjs/react
+package react  
+
+type ADef struct { ... }   // the <a ...> component
+type AProps struct { ... } // props for <a ...> component
+func A(...) *ADef { ... }  // create an <a ...> element
+```
+
 ### PureRender
 
 Whether to automatically `PureRender` for components whose corresponding state and props values are [comparable](https://golang.org/ref/spec#Comparison_operators)
