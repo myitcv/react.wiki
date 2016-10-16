@@ -31,7 +31,7 @@ We need to consider intrinsic components and user-defined components (the answer
 package react  
 
 type ADef struct { ... }   // the <a ...> component
-type AProps struct { ... } // props for <a ...> component
+type AProps struct { ... } // props type for <a ...> component
 func A(...) *ADef { ... }  // create an <a ...> element
 
 
@@ -39,8 +39,8 @@ func A(...) *ADef { ... }  // create an <a ...> element
 package hellomessage
 
 type HelloMessageDef struct { ... } // the <HelloMessage ... > component
-type HelloMessageProps struct { ... } // props for <HelloMessage ...> component
-type HelloMessageState struct { ... } // state for <HelloMessage ...> component
+type HelloMessageProps struct { ... } // props type for <HelloMessage ...> component
+type HelloMessageState struct { ... } // state type for <HelloMessage ...> component
 
 ```
 
