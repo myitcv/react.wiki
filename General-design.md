@@ -1,7 +1,9 @@
 ### Terminology
 
-* **Component** - a type and corresponding method set definition; this is equivalent to a React component, e.g. [`HelloMessageDef`](https://godoc.org/github.com/myitcv/gopherjs/react/examples/hellomessage#HelloMessageDef)
-* **Element** - an instance of a component's pointer type, e.g. `*HelloMessageDef`
+* **Component** - a type and corresponding method set definition; this is equivalent to a React component, e.g. the `HelloMessage` component is defined by the type [`HelloMessageDef`](https://godoc.org/github.com/myitcv/gopherjs/react/examples/hellomessage#HelloMessageDef) and corresponding method set defined on `*HelloMessageDef`
+* **Element** - a component's pointer type value, e.g. `&HelloMessageDef{ ... }`, generally created via a call to a components exported helper function, e.g. [`HelloMessage`](https://godoc.org/github.com/myitcv/gopherjs/react/examples/hellomessage#HelloMessage)
+* **Props** - a component's corresponding props type value, e.g. [`HelloMessageProps{ ... }`](https://godoc.org/github.com/myitcv/gopherjs/react/examples/hellomessage#HelloMessageProps) (which is the props type for the `HelloMessage` component)
+* **State** - a component's corresponding state type value, e.g. [`TimerState{ ... }`](https://godoc.org/github.com/myitcv/gopherjs/react/examples/timer#TimerState) (which is the state type for the [`Timer`](https://godoc.org/github.com/myitcv/gopherjs/react/examples/timer#TimerDef) component)
 
 ### Code generation
 
@@ -35,6 +37,10 @@ func A(...) *ADef { ... }  // create an <a ...> element
 
 // github.com/myitcv/gopherjs/react/examples/hellomessage
 package hellomessage
+
+type HelloMessageDef struct { ... } // the <HelloMessage ... > component
+type HelloMessageProps struct { ... } // props for <HelloMessage ...> component
+type HelloMessageState struct { ... } // state for <HelloMessage ...> component
 
 ```
 
