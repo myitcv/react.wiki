@@ -21,7 +21,12 @@ What naming convention should we use for:
 
 when it comes to defining GopherJS React components?
 
-We need to consider intrinsic components and user-defined components (the answers may be different)
+We need to consider:
+
+* intrinsic components
+* user-defined components 
+
+(the answers may be different)
 
 ```go
 // ********
