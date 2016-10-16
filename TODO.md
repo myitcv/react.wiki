@@ -7,6 +7,9 @@
 * Solve various bugs:
   * `Timer` example blows up when we `http.Get` our Go source code for the examples
   * `Timer` example blows up when clicking different tab in `Examples` component
+* Complete definition of:
+  * Intrinsic components and their props types (React props are subtly different to `honnef.co/go/js/dom`)
+  * React types like `SyntheticEvent` etc
 * Deal with https://github.com/myitcv/gopherjs/wiki/General-design#intrinsic-components when we have a solution to https://github.com/gopherjs/gopherjs/issues/236
 * Encourage use of (generated) immutable types for state and props (using some variant of https://github.com/myitcv/immutable)
 * Implement support for custom `ShouldComponentUpdate`
