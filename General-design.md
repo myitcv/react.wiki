@@ -1,3 +1,8 @@
+### Terminology
+
+* **Component** - a type and corresponding method set definition; this is equivalent to a React component, e.g. [`HelloMessageDef`](https://godoc.org/github.com/myitcv/gopherjs/react/examples/hellomessage#HelloMessageDef)
+* **Element** - an instance of a component's pointer type, e.g. `*HelloMessageDef`
+
 ### Code generation
 
 The general approach being proposed is that components will be declared by the developer, followed by some element of code generation to do the grunt work of helper-method generation etc. More details to follow
@@ -6,7 +11,13 @@ See the wiki for [code generator design](https://github.com/myitcv/gopherjs/wiki
 
 ### Naming convention
 
-What naming convention should we use for packages, types and functions?
+What naming convention should we use for:
+
+* packages
+* types (components, props and state)
+* functions (e.g. to create elements from components)
+
+when it comes to defining GopherJS React components?
 
 We need to consider intrinsic components and user-defined components (the answers may be different)
 
@@ -20,6 +31,11 @@ package react
 type ADef struct { ... }   // the <a ...> component
 type AProps struct { ... } // props for <a ...> component
 func A(...) *ADef { ... }  // create an <a ...> element
+
+
+// github.com/myitcv/gopherjs/react/examples/hellomessage
+package hellomessage
+
 ```
 
 ### PureRender
