@@ -11,8 +11,8 @@ Requires:
 * [NodeJS](https://nodejs.org/en/) (tested with v6.6.0)
 
 ```
-go get -u github.com/myitcv/gopherjs/react/example
-cd $GOPATH/src/github.com/myitcv/gopherjs/react/example
+go get -u github.com/myitcv/gopherjs/react/examples
+cd $GOPATH/src/github.com/myitcv/gopherjs/react/examples
 npm install
 gopherjs serve -w
 ```
