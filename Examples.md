@@ -12,7 +12,7 @@ Requires:
 
 ```
 go get -u github.com/myitcv/gopherjs/react/examples
-cd $GOPATH/src/github.com/myitcv/gopherjs/react/examples
+cd $(go list -f '{{.Dir}}' github.com/myitcv/gopherjs/react/examples)
 npm install
 gopherjs serve -w
 ```
