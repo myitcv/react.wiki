@@ -17,7 +17,7 @@ npm install
 gopherjs serve -w
 ```
 
-Now navigate to [http://localhost:8080](http://localhost:8080)
+Now navigate to http://localhost:8080/github.com/myitcv/gopherjs/react/examples/
 
 ### More details
 
