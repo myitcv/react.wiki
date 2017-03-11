@@ -1,8 +1,6 @@
 ### Next
 
-* Tidy up React core code, constants etc
 * Better document the examples in code
-* Ensure `godoc` output looks sensible and is useful
 * `vet` and `lint` the code (component method variable names are all over the place for example)
 * Solve various bugs:
   * `Timer` example blows up when we `http.Get` our Go source code for the examples
