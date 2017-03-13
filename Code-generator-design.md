@@ -1,6 +1,6 @@
 ### Design
 
-TBD - include some notes on overall design/approach, plus a diagram or two
+![](https://s3-eu-west-1.amazonaws.com/github.com.myitcv.gopherjs/reactGen.png)
 
 ### Assumptions
 
@@ -12,3 +12,4 @@ Detail to follow here
 
 1. prevent state and props types from being `*js.Object`-special (and most importantly remember rationale for needing this...)
 2. Reference use of `gg` or `gai` for making code generation an automatic part of workflow
+
