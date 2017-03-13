@@ -7,13 +7,18 @@ _I will try to maintain the live version `@master` of these examples_
 Requires:
 
 * A working [Go 1.7.x](https://golang.org/dl/) installation
-* [GopherJS](https://github.com/gopherjs/gopherjs)
 * [NodeJS](https://nodejs.org/en/) (tested with v6.6.0)
 
-```
+```bash
 go get -u github.com/myitcv/gopherjs/react/examples
+
+# amend GOPATH and PATH to use the vendored code
+export GOPATH=$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor:$GOPATH
+export PATH=$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor/bin:$PATH
+
 cd $(go list -f '{{.Dir}}' github.com/myitcv/gopherjs/react/examples)
 npm install
+go install github.com/gopherjs/gopherjs
 gopherjs serve -w
 ```
 
