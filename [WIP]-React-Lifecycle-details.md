@@ -1,4 +1,4 @@
-```
+```bash
 Timer constructor
 Timer GetInitialState
 Timer ComponentWillMount
