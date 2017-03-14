@@ -111,8 +111,8 @@ You can now optionally implement:
 
 * `ComponentWillMount()`
 * `ComponentDidMount()`
-* `ComponentWillReceiveProps(...)` (requires hand-spun "generated" code, see `gen_*.go` files)
-* `GetInitialState() ...` (requires hand-spun "generated" code, see `gen_*.go` files)
+* `ComponentWillReceiveProps(...)`
+* `GetInitialState() ...`
 * `ComponentWillUnmount()`
 
 not forgetting to re-run `go generate` after any change.
