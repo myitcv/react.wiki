@@ -36,7 +36,8 @@ Usage of reactGen:
 Let's assume we want to create a variant on the `HelloMessage` component:
 
 ```go
-// File: hello_message.go
+// hello_message.go
+
 package hellomessage
 
 import (
