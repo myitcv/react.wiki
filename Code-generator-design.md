@@ -1,6 +1,6 @@
 ### Design
 
-![](https://s3-eu-west-1.amazonaws.com/github.com.myitcv.gopherjs/reactGen.png)
+![](https://s3-eu-west-1.amazonaws.com/github.com.myitcv.gopherjs/reactGenv2.png)
 
 ### Assumptions
 
