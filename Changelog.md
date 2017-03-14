@@ -1,3 +1,12 @@
+### [2017-03-14](https://github.com/myitcv/gopherjs/tree/c19b110f5f7b154dd37d753b44f485146fa417f7) - Getting ready for Spring
+
+* Code cleanup and various bug fixes
+* More code-level documentation, `go doc`-level comment updates, wiki updates (including improved instructions on [getting the examples running locally](https://github.com/myitcv/gopherjs/wiki/Examples))
+* Initial cut of `reactGen`, a `go generate` tool to help with component development - see [Creating a GopherJS React App](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app)
+* Support for `ComponentWillReceiveProps` lifecycle events
+* Synchronous `SetState(...)` (with respect to `State()`) - see [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas)
+* Support for `Equals` methods on state and props types - see [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas) 
+
 ### [2016-10-16](https://github.com/myitcv/gopherjs/tree/2944fcd25f18439d6e7db90ff71e703cd2faabe7) - Initial Release
 
 * Initial cut of React bindings demonstrated via examples that mirror the [React JS](https://facebook.github.io/react/) homepage examples
