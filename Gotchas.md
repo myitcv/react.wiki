@@ -1,6 +1,6 @@
-### `SetState(...)` does not merge
+### `SetState(...)` updates `State()` synchronously
 
-[`setState` in ReactJS](https://facebook.github.io/react/docs/component-api.html#setstate) is defined as follows:
+[`setState` in ReactJS](https://facebook.github.io/react/docs/react-component.html#setstate) is defined as follows:
 
 ```
 void setState(
@@ -8,10 +8,14 @@ void setState(
   [function callback]
 )
 ```
+> _Performs a shallow merge of nextState into current state..._
 
-It performs a shallow merge of nextState into current state.
+> _`setState()` does not immediately mutate `this.state` but creates a pending state transition. Accessing `this.state` after calling this method can potentially return the existing value._
 
-In `gopherjs/react`, no merging is done as state is a struct value (i.e. it is defined in terms of structs). Hence to only partially update state, you need to take the current value into account:
+There are two significant differences to these semantics in `github.com/myitcv/gopherjs/react`:
+
+* `SetState(...)` immediately reflects via `State()`
+* There is no shallow merge as state is a struct value. Hence to only partially update state, you need only mutate a copy of the current value:
 
 ```go
 type MyAppDef struct {
