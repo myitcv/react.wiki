@@ -8,7 +8,6 @@ See the [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog) for notic
 
 * Experimental; API surface will change
 * Basically working with simple examples
-* Code-generator currently does not exist; you need to do stuff by hand
 
 Please [raise issues](https://github.com/myitcv/gopherjs/issues) if you find problems
 
