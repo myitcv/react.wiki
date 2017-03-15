@@ -2,6 +2,8 @@ A fully-working GopherJS React application can be found [here](http://github.com
 
 _I will try to maintain the live version `@master` of these examples_
 
+[Examples Showcase](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/examplesshowcase/)
+
 ### Get it working locally
 
 Requires:
