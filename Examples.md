@@ -1,13 +1,27 @@
-A fully-working GopherJS React application can be found [here](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/), the source of which can be found [here](https://github.com/myitcv/gopherjs/tree/master/react/examples)
+### Live Examples
 
-_I will try to maintain the live version `@master` of these examples_
+* [Examples Showcase](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/examplesshowcase/) - contains all the following examples (found in `github.com/myitcv/gopherjs/react/examples/...`)
+* [`hellomessage.HelloMessage`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/hellomessage/) (_standalone_) - demonstrates the simple use of a Props type
+* [`timer.Timer`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/timer/) (_standalone_) - demonstrates the use of a State type
+* [`todoapp.TodoApp`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/todoapp/) (_standalone_) - demonstrates the use of state and event handling, but also the problems of having a non-comparable state struct type
+* [`immtodoapp.TodoApp`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/immtodoapp/) (_standalone_) - a reimplementation of `todoapp.TodoApp` using immutable data structures
+* [`markdowneditor.MarkdownEditor`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/markdowneditor/) (_standalone_) - demonstrates the use of an external Javascript library.
 
-### Get it working locally
+Each of these examples are separate web applications, the source for which can be found [here](https://github.com/myitcv/gopherjs/tree/master/react/sites).
+
+The sites use various example components that can be found in sub directories beneath [here](https://github.com/myitcv/gopherjs/tree/master/react/sites).
+
+### Get examples working locally
 
 Requires:
 
 * A working [Go 1.7.x](https://golang.org/dl/) installation
 * [NodeJS](https://nodejs.org/en/) (tested with v6.6.0)
+
+First:
+
+
+
 
 ```bash
 go get -u github.com/myitcv/gopherjs/react/examples
@@ -16,13 +30,23 @@ go get -u github.com/myitcv/gopherjs/react/examples
 export GOPATH="$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor:$GOPATH"
 export PATH="$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor/bin:$PATH"
 
-cd $(go list -f '{{.Dir}}' github.com/myitcv/gopherjs/react/examples)
-npm install
 go install github.com/gopherjs/gopherjs
+
+cd $(go list -f '{{.Dir}}' github.com/myitcv/gopherjs/sites)
+```
+
+Each of the sites under [`sites/`](https://github.com/myitcv/gopherjs/tree/master/sites) can be run up locally. Let us assume we want to run the `examplesshowcase` web app:
+
+
+```bash
+# examplesshowcase
+
+cd examplesshowcase
+npm install
 gopherjs serve -w
 ```
 
-Now navigate to [http://localhost:8080/github.com/myitcv/gopherjs/react/examples/](http://localhost:8080/github.com/myitcv/gopherjs/react/examples/)
+Now navigate to [http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/](http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/). Substitue `examplesshowcase` for the site you want to run.
 
 ### More details
 
