@@ -7,7 +7,7 @@
 * [`immtodoapp.TodoApp`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/immtodoapp/) (_standalone_) - a reimplementation of `todoapp.TodoApp` using immutable data structures
 * [`markdowneditor.MarkdownEditor`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/markdowneditor/) (_standalone_) - demonstrates the use of an external Javascript library.
 
-Each of these examples are separate web applications, the source for which can be found [here](https://github.com/myitcv/gopherjs/tree/master/react/sites).
+Each of these examples are separate web applications, the source for which can be found [here](https://github.com/myitcv/gopherjs/tree/master/sites).
 
 The sites use various example components that can be found in sub directories beneath [here](https://github.com/myitcv/gopherjs/tree/master/react/sites).
 
