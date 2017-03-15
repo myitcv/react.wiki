@@ -46,7 +46,7 @@ npm install
 gopherjs serve -w
 ```
 
-Now navigate to [http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/](http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/). Substitue `examplesshowcase` for the site you want to run.
+Now navigate to [http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/](http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/) (clearly substitue `examplesshowcase` for the site you want to run)
 
 ### More details
 
