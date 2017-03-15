@@ -9,8 +9,6 @@ Requires:
 * A working [Go 1.7.x](https://golang.org/dl/) installation
 * [NodeJS](https://nodejs.org/en/) (tested with v6.6.0)
 
-    go get -u github.com/myitcv/gopherjs/react/examples
-
 ```bash
 go get -u github.com/myitcv/gopherjs/react/examples
 
