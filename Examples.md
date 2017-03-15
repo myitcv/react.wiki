@@ -32,7 +32,7 @@ export PATH="$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor/bin:$PA
 
 go install github.com/gopherjs/gopherjs
 
-cd $(go list -f '{{.Dir}}' github.com/myitcv/gopherjs/sites)
+cd "$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/sites"
 ```
 
 Each of the sites under [`sites/`](https://github.com/myitcv/gopherjs/tree/master/sites) can be run up locally. Let us assume we want to run the `examplesshowcase` web app:
