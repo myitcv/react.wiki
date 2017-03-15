@@ -1,6 +1,10 @@
 ### Next
 
-* Create immutable data examples, using `github.com/myitcv/immutable`
+* ~Create immutable data examples, using `github.com/myitcv/immutable`~ - done but not announced via [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog)
+* Make the examples page three tabs: a) ReactJS examples, b) Immutable examples and c) a demonstration of the lifecycle of components (an outer and an inner component). This will require:
+  * A state instance to control what tab we are on
+  * Implementing a top level control that does all the Bootstrap business
+  * Implementing based Bootstrap components like `<nav>`
 * Complete documentation of the code
 * Complete `lint` of the code
 * Complete definition of:
