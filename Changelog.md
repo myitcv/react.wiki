@@ -1,6 +1,7 @@
 ### [2017-03-14](https://github.com/myitcv/gopherjs/tree/c19b110f5f7b154dd37d753b44f485146fa417f7) - Getting ready for Spring
 
 * Code cleanup and various bug fixes
+* All the [examples](https://github.com/myitcv/gopherjs/tree/master/react/examples) updated to latest best practice; updated the [live examples site](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/)
 * More code-level documentation, `go doc`-level comment updates, wiki updates (including improved instructions on [getting the examples running locally](https://github.com/myitcv/gopherjs/wiki/Examples))
 * Initial cut of `reactGen`, a `go generate` tool to help with component development - see [Creating a GopherJS React App](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app)
 * Support for `ComponentWillReceiveProps` lifecycle events
