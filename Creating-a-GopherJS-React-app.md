@@ -1,6 +1,6 @@
 ### Creating a new GopherJS React app
 
-For now, copy/paste/hack [the examples](https://github.com/myitcv/gopherjs/tree/master/react/examples) application.
+For now, copy/paste/hack any of [the example sites](https://github.com/myitcv/gopherjs/tree/master/sites).
 
 _**TODO** - need a way to `init` a GopherJS React project_
 
