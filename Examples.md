@@ -9,7 +9,7 @@
 
 Each of these examples are separate web applications, the source for which can be found [here](https://github.com/myitcv/gopherjs/tree/master/sites).
 
-The sites use various example components that can be found in sub directories beneath [here](https://github.com/myitcv/gopherjs/tree/master/react/sites).
+The sites use various example components that can be found in sub directories beneath [here](https://github.com/myitcv/gopherjs/tree/master/react/examples).
 
 ### Get examples working locally
 
