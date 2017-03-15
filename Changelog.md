@@ -1,4 +1,11 @@
-### [2017-03-14](https://github.com/myitcv/gopherjs/tree/c19b110f5f7b154dd37d753b44f485146fa417f7) - Getting ready for Spring
+### [2017-03-15](https://github.com/myitcv/gopherjs/tree/9fe41b550ac2299624ad50aa0e90b446b198e772) - a spring in my step
+
+* Generated files now contain comments consistent with https://github.com/golang/go/issues/13560#issuecomment-277804473
+* Initial cut of an example component, `immtodoapp.TodoApp`, that uses `github.com/myitcv/immutable` to generate immutable data structures. `Examples` component also re-written to be immutable-based
+* Separated example "sites" (i.e. web apps) from the components themselves. This is now reflected in the [Examples](https://github.com/myitcv/gopherjs/wiki/Examples) wiki. Also makes it easier to copy/paste/hack any of the sites and the example components they reference.
+* Tidy up `_vendor` directory
+
+### [2017-03-14](https://github.com/myitcv/gopherjs/tree/c19b110f5f7b154dd37d753b44f485146fa417f7) - spring clean
 
 * Code cleanup and various bug fixes
 * All the [examples](https://github.com/myitcv/gopherjs/tree/master/react/examples) updated to latest best practice; updated the [live examples site](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/)
@@ -13,12 +20,3 @@
 * Initial cut of React bindings demonstrated via examples that mirror the [React JS](https://facebook.github.io/react/) homepage examples
 * The beginnings of a wiki, some examples
 * No real code-level documentation
-
----
-
-### WIP for next "cut"
-
-* Generated files now contain comments consistent with https://github.com/golang/go/issues/13560#issuecomment-277804473
-* Initial cut of an example component, `immtodoapp.TodoApp`, that uses `github.com/myitcv/immutable` to generate immutable data structures. `Examples` component also re-written to be immutable-based
-* Separated example "sites" (i.e. web apps) from the components themselves. This is now reflected in the [Examples](https://github.com/myitcv/gopherjs/wiki/Examples) wiki. Also makes it easier to copy/paste/hack any of the sites and the example components they reference.
-* Tidy up `_vendor` directory
