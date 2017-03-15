@@ -15,7 +15,7 @@ The sites use various example components that can be found in sub directories be
 
 Requires:
 
-* A working [Go 1.7.x](https://golang.org/dl/) installation
+* A working [Go](https://golang.org/dl/) installation (at least `1.7`)
 * [NodeJS](https://nodejs.org/en/) (tested with v6.6.0)
 
 First:
