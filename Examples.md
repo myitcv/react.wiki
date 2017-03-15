@@ -13,8 +13,8 @@ Requires:
 go get -u github.com/myitcv/gopherjs/react/examples
 
 # amend GOPATH and PATH to use the vendored code
-export GOPATH=$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor:$GOPATH
-export PATH=$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor/bin:$PATH
+export GOPATH="$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor:$GOPATH"
+export PATH="$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor/bin:$PATH"
 
 cd $(go list -f '{{.Dir}}' github.com/myitcv/gopherjs/react/examples)
 npm install
