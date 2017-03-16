@@ -43,7 +43,7 @@ Each of the sites under [`sites/`](https://github.com/myitcv/gopherjs/tree/maste
 
 cd examplesshowcase
 npm install
-gopherjs serve -w
+gopherjs serve
 ```
 
 Now navigate to [http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/](http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/) (clearly substitue `examplesshowcase` for the site you want to run)
