@@ -54,7 +54,7 @@ The components defined as part of this correspond (quite closely) to the [React 
 
 * [`HelloMessage`](https://github.com/myitcv/gopherjs/blob/master/react/examples/hellomessage/hello_message.go)
 * [`Timer`](https://github.com/myitcv/gopherjs/blob/master/react/examples/timer/timer.go)
-* [`TodoApp`](https://github.com/myitcv/gopherjs/blob/master/react/examples/todoapp/todo_app.go)
+* [`TodoApp`](https://github.com/myitcv/gopherjs/blob/master/react/examples/todoapp/todo_app.go) (and the [immutable reimplementation](https://github.com/myitcv/gopherjs/blob/master/react/examples/immtodoapp/todo_app.go))
 * [`MarkdownEditor`](https://github.com/myitcv/gopherjs/blob/master/react/examples/markdowneditor/markdown_editor.go)
 
 The [`Examples`](https://github.com/myitcv/gopherjs/blob/master/react/examples/examples.go) container component is a simple wrapper for showcasing the above examples.
