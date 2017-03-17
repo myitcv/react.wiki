@@ -1,11 +1,11 @@
 ### Live Examples
 
-* [Examples Showcase](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/examplesshowcase/) - contains all the following examples (found in `github.com/myitcv/gopherjs/react/examples/...`)
-* [`hellomessage.HelloMessage`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/hellomessage/) (_standalone_) - demonstrates the simple use of a Props type
-* [`timer.Timer`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/timer/) (_standalone_) - demonstrates the use of a State type
-* [`todoapp.TodoApp`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/todoapp/) (_standalone_) - demonstrates the use of state and event handling, but also the problems of having a non-comparable state struct type
-* [`immtodoapp.TodoApp`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/immtodoapp/) (_standalone_) - a reimplementation of `todoapp.TodoApp` using immutable data structures
-* [`markdowneditor.MarkdownEditor`](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/markdowneditor/) (_standalone_) - demonstrates the use of an external Javascript library.
+* [Examples Showcase](http://blog.myitcv.org.uk/gopherjs_examples_sites/examplesshowcase/) - contains all the following examples (found in `github.com/myitcv/gopherjs/react/examples/...`)
+* [`hellomessage.HelloMessage`](http://blog.myitcv.org.uk/gopherjs_examples_sites/hellomessage/) (_standalone_) - demonstrates the simple use of a Props type
+* [`timer.Timer`](http://blog.myitcv.org.uk/gopherjs_examples_sites/timer/) (_standalone_) - demonstrates the use of a State type
+* [`todoapp.TodoApp`](http://blog.myitcv.org.uk/gopherjs_examples_sites/todoapp/) (_standalone_) - demonstrates the use of state and event handling, but also the problems of having a non-comparable state struct type
+* [`immtodoapp.TodoApp`](http://blog.myitcv.org.uk/gopherjs_examples_sites/immtodoapp/) (_standalone_) - a reimplementation of `todoapp.TodoApp` using immutable data structures
+* [`markdowneditor.MarkdownEditor`](http://blog.myitcv.org.uk/gopherjs_examples_sites/markdowneditor/) (_standalone_) - demonstrates the use of an external Javascript library.
 
 Each of these examples are separate web applications, the source for which can be found [here](https://github.com/myitcv/gopherjs/tree/master/sites).
 
