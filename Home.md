@@ -6,7 +6,7 @@ See the [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog) for notic
 
 ### Current state
 
-* Experimental; API surface will change
+* Beta; API surface will change
 * Basically working with simple examples
 
 Please [raise issues](https://github.com/myitcv/gopherjs/issues) if you find problems
