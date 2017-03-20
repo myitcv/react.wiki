@@ -1,6 +1,10 @@
 ### About
 
-`github.com/myitcv/gopherjs/react` is a set of [GopherJS](http://www.gopherjs.org/) bindings for Facebook's [React](https://facebook.github.io/react/), a Javascript library for building user interfaces.
+[`github.com/myitcv/gopherjs/react`](https://godoc.org/github.com/myitcv/gopherjs/react) is a set of [GopherJS](http://www.gopherjs.org/) bindings for Facebook's [React](https://facebook.github.io/react/), a Javascript library for building user interfaces.
+
+```
+go get -u github.com/myitcv/gopherjs/react
+```
 
 See the [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog) for notices of significant updates.
 
