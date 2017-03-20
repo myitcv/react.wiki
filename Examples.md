@@ -16,7 +16,6 @@ The sites use various example components that can be found in sub directories be
 Requires:
 
 * A working [Go](https://golang.org/dl/) installation (at least `1.7`)
-* [NodeJS](https://nodejs.org/en/) (tested with v6.6.0)
 
 First:
 
@@ -33,31 +32,18 @@ export PATH="$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/_vendor/bin:$PA
 go install github.com/gopherjs/gopherjs
 
 cd "$(go list -f '{{.Dir}}' github.com/myitcv/gopherjs)/sites"
-```
 
-Each of the sites under [`sites/`](https://github.com/myitcv/gopherjs/tree/master/sites) can be run up locally. Let us assume we want to run the `examplesshowcase` web app:
-
-
-```bash
-# examplesshowcase
-
-cd examplesshowcase
-npm install
 gopherjs serve
 ```
 
-Now navigate to [http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/](http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/) (clearly substitue `examplesshowcase` for the site you want to run)
+Each of the sites under [`sites/`](https://github.com/myitcv/gopherjs/tree/master/sites) are now available: 
 
-### More details
-
-The components defined as part of this correspond (quite closely) to the [React homepage examples](https://facebook.github.io/react/):
-
-* [`HelloMessage`](https://github.com/myitcv/gopherjs/blob/master/react/examples/hellomessage/hello_message.go)
-* [`Timer`](https://github.com/myitcv/gopherjs/blob/master/react/examples/timer/timer.go)
-* [`TodoApp`](https://github.com/myitcv/gopherjs/blob/master/react/examples/todoapp/todo_app.go) (and the [immutable reimplementation](https://github.com/myitcv/gopherjs/blob/master/react/examples/immtodoapp/todo_app.go))
-* [`MarkdownEditor`](https://github.com/myitcv/gopherjs/blob/master/react/examples/markdowneditor/markdown_editor.go)
-
-The [`Examples`](https://github.com/myitcv/gopherjs/blob/master/react/examples/examples.go) container component is a simple wrapper for showcasing the above examples.
+* [http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/](http://localhost:8080/github.com/myitcv/gopherjs/sites/examplesshowcase/)
+* [http://localhost:8080/github.com/myitcv/gopherjs/sites/hellomessage/](http://localhost:8080/github.com/myitcv/gopherjs/sites/hellomessage/)
+* [http://localhost:8080/github.com/myitcv/gopherjs/sites/timer/](http://localhost:8080/github.com/myitcv/gopherjs/sites/timer/)
+* [http://localhost:8080/github.com/myitcv/gopherjs/sites/todoapp/](http://localhost:8080/github.com/myitcv/gopherjs/sites/todoapp/)
+* [http://localhost:8080/github.com/myitcv/gopherjs/sites/immtodoapp/](http://localhost:8080/github.com/myitcv/gopherjs/sites/immtodoapp/)
+* [http://localhost:8080/github.com/myitcv/gopherjs/sites/markdowneditor/](http://localhost:8080/github.com/myitcv/gopherjs/sites/markdowneditor/)
 
 
 ### Creating a GopherJS React application
