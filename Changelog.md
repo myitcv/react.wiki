@@ -25,6 +25,8 @@
 
 ### WIP - Next "release"
 
+Written based on [this diff](https://github.com/myitcv/gopherjs/compare/9fe41b550ac2299624ad50aa0e90b446b198e772...master)
+
 * Fixed docs around use of `gopherjs serve`
 * Examples now hosted via Github Pages
 * `<span>` HTML element added
