@@ -26,3 +26,4 @@
 ### WIP - Next "release"
 
 * `<span>` HTML element added
+* Proper package docs so that snippets in on https://godoc.org/ are sane
