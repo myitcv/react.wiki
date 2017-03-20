@@ -31,3 +31,5 @@ Written based on [this diff](https://github.com/myitcv/gopherjs/compare/9fe41b55
 * Examples now hosted via Github Pages
 * `<span>` HTML element added
 * Proper package docs so that snippets in on https://godoc.org/ are sane
+* Remove dependency on NodeJS
+* Fix `.gitattributes` of project for proper detection of language etc.
