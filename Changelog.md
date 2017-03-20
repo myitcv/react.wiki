@@ -25,5 +25,7 @@
 
 ### WIP - Next "release"
 
+* Fixed docs around use of `gopherjs serve`
+* Examples now hosted via Github Pages
 * `<span>` HTML element added
 * Proper package docs so that snippets in on https://godoc.org/ are sane
