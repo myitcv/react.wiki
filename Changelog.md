@@ -20,3 +20,9 @@
 * Initial cut of React bindings demonstrated via examples that mirror the [React JS](https://facebook.github.io/react/) homepage examples
 * The beginnings of a wiki, some examples
 * No real code-level documentation
+
+---
+
+### WIP - Next "release"
+
+* `<span>` HTML element added
