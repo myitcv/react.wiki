@@ -37,4 +37,4 @@ With thanks to the following for their previous work on GopherJS and related pro
 * [@neelance](https://github.com/neelance)
 * [@shurcooL](https://github.com/shurcooL)
 * [@dominikh](https://github.com/dominikh)
-* [@lejatorn](https://twitter.com/lejatorn)
+* [@mpl](https://github.com/mpl)
