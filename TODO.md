@@ -7,7 +7,7 @@
   * Implementing a top level control that does all the Bootstrap business
   * Implementing based Bootstrap components like `<nav>`
 * Complete documentation of the code
-* ~Remove dependency on NodeJS~
+* ~Remove dependency on NodeJS~ - done but not announced via [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog)
 * Complete `lint` of the code
 * Complete definition of:
   * Intrinsic components and their props types (React props are subtly different to `honnef.co/go/js/dom`)
