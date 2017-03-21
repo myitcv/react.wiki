@@ -33,3 +33,4 @@ Written based on [this diff](https://github.com/myitcv/gopherjs/compare/9fe41b55
 * Proper package docs so that snippets in on https://godoc.org/ are sane
 * Remove dependency on NodeJS
 * Fix `.gitattributes` of project for proper detection of language etc.
+* Bundle React by default (with `debug` build tag allowing the inclusion of the non-minified React `.js` files)
