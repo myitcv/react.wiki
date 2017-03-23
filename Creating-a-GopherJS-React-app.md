@@ -2,6 +2,25 @@
 
 For now, copy/paste/hack any of [the example sites](https://github.com/myitcv/gopherjs/tree/master/sites).
 
+By default, React's [production version `.js` files](https://facebook.github.io/react/docs/installation.html#development-and-production-versions) (`react.min.js` and `react-dom.min.js`) are bundled with a GopherJS build that references the `github.com/myitcv/gopherjs/react` package. This means you don't have to separately load React (see [the Examples Showcase `index.html` file](https://github.com/myitcv/gopherjs/blob/master/sites/examplesshowcase/index.html) for example).
+
+To bundle the development version `.js` files (which "includes many helpful warnings"), provide the build tag `debug`:
+
+```bash
+# bundle React development version .js files
+gopherjs serve --tags debug
+```
+
+To prevent any bundling at all, use the `noReactBundle` build tag:
+
+```bash
+# do not bundle React
+gopherjs serve --tags noReactBundle
+```
+
+This obviously requires React to have been loaded separately. 
+
+
 _**TODO** - need a way to `init` a GopherJS React project_
 
 ### Initial setup
