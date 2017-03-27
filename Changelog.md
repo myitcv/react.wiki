@@ -35,3 +35,4 @@ Written based on [this diff](https://github.com/myitcv/gopherjs/compare/9fe41b55
 * Fix `.gitattributes` of project for proper detection of language etc.
 * Bundle React by default (with `debug` build tag allowing the inclusion of the non-minified React `.js` files)
 * Initial cut of `stateGen`, a `go generate` program that helps with the creation of state trees for GopherJS React applications
+* Fixed bug whereby [`Render` was unconditionally called](https://github.com/myitcv/gopherjs/pull/34) for state-only components when re-rendered by their parent components
