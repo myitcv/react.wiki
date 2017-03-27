@@ -1,13 +1,8 @@
 ### Next
 
-* ~Create immutable data examples, using `github.com/myitcv/immutable`~ - done but not announced via [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog)
-* Introduce Bootstrap React package (with elements like `<nav>` etc)
-* Make the examples page three tabs: a) ReactJS examples, b) Immutable examples and c) a demonstration of the lifecycle of components (an outer and an inner component). This will require:
-  * A state instance to control what tab we are on
-  * Implementing a top level control that does all the Bootstrap business
-  * Implementing based Bootstrap components like `<nav>`
+* Put together a more comprehensive example that uses `stateGen`
+* Add a third tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
 * Complete documentation of the code
-* ~Remove dependency on NodeJS~ - done but not announced via [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog)
 * Complete `lint` of the code
 * Complete definition of:
   * Intrinsic components and their props types (React props are subtly different to `honnef.co/go/js/dom`)
