@@ -1,6 +1,6 @@
 ### [2017-03-27](https://github.com/myitcv/gopherjs/tree/c6a4a02106a183348900b52e1b869146fe88f9f1) - more power to `go generate`
 
-* Bundle React by default (with `debug` build tag allowing the inclusion of the non-minified React `.js` files) - [more details](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app#creating-a-new-gopherjs-react-app). This enabled us to remove the dependency on NodeJS
+* Bundle React by default - [more details](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app#creating-a-new-gopherjs-react-app). This enabled us to remove the dependency on NodeJS
 * Initial cut of `stateGen`, a `go generate` program that helps with the creation of state trees for GopherJS React applications - [docs to follow](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app#creating-state-trees-with-stategen)
 * Fixed bug whereby [`Render` was called unconditionally](https://github.com/myitcv/gopherjs/pull/34) for state-only components when re-rendered by their parent components
 * Fixed docs around use of `gopherjs serve`
