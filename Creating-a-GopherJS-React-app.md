@@ -137,3 +137,7 @@ You can now optionally implement:
 not forgetting to re-run `go generate` after any change.
 
 See the [various examples](https://github.com/myitcv/gopherjs/wiki/Examples) for instances of these methods but take note of the [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas)
+
+### Creating state trees
+
+_Notes on `stateGen` to follow_
