@@ -1,5 +1,8 @@
 ### Next
 
+* Get resolution on these two core GopherJS issues:
+  * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
+  * https://github.com/gopherjs/gopherjs/issues/236 - much cleaner pattern with respect to component props (no callback required)
 * Put together a more comprehensive example that uses `stateGen`
 * Add a third tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
 * Complete documentation of the code
