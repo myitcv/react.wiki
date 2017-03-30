@@ -39,3 +39,4 @@
 
 Written based on [this diff](https://github.com/myitcv/gopherjs/compare/c6a4a02106a183348900b52e1b869146fe88f9f1...master)
 
+* Initial cut of `reactGen -init <template>` - [wiki](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app) updated
