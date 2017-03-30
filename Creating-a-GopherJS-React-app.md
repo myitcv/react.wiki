@@ -1,27 +1,3 @@
-### Creating a new GopherJS React app
-
-For now, copy/paste/hack any of [the example sites](https://github.com/myitcv/gopherjs/tree/master/sites).
-
-By default, React's [production version `.js` files](https://facebook.github.io/react/docs/installation.html#development-and-production-versions) (`react.min.js` and `react-dom.min.js`) are bundled with a GopherJS build that references the `github.com/myitcv/gopherjs/react` package. This means you don't have to separately load React (see [the Examples Showcase `index.html` file](https://github.com/myitcv/gopherjs/blob/master/sites/examplesshowcase/index.html) for example).
-
-To bundle the development version `.js` files (which "includes many helpful warnings"), provide the build tag `debug`:
-
-```bash
-# bundle React development version .js files
-gopherjs serve --tags debug
-```
-
-To prevent any bundling at all, use the `noReactBundle` build tag:
-
-```bash
-# do not bundle React
-gopherjs serve --tags noReactBundle
-```
-
-This obviously requires React to have been loaded separately. 
-
-
-_**TODO** - need a way to `init` a GopherJS React project_
 
 ### Initial setup
 
@@ -43,16 +19,57 @@ reactGen -help
 should show you the options to `reactGen`, something like:
 
 ```
-Usage of reactGen:
+Usage:  reactGen [-init <template>] [-gglog <log_level>] [-licenseFile <filepath>]
+
   -gglog string
         log level; one of info, warning, error, fatal (default "fatal")
+  -init value
+        create a GopherJS React application using the specified template (see below)
   -licenseFile string
         file that contains a license header to be inserted at the top of each generated file
+
+...
 ```
+
+### Create a minimal React app
+
+Create yourself a new directory somewhere in your `GOPATH`; let's assume you call that directory `helloworld`. Within that directory now run:
+
+```
+# assuming we are in /path/to/helloworld
+
+reactGen -init minimal
+```
+
+Now let's verify everything is working. Let's first confirm our app will be visible to GopherJS:
+
+```
+go list
+```
+
+should output the import path of the app we have just created. Your output will be different, but here is the output for the [sample helloworld](http://blog.myitcv.org.uk/gopherjs_examples_sites/helloworld/):
+
+```
+github.com/myitcv/gopherjs/sites/helloworld
+```
+
+If this doesn't result in any errors, we're all set. So let's serve the app:
+
+```
+gopherjs serve
+```
+
+and then navigate to:
+
+```
+echo "http://localhost:8080/$(go list)"
+```
+
+(which evaluates to `http://localhost:8080/github.com/myitcv/gopherjs/sites/helloworld` for the sample)
 
 ### Writing components
 
-Let's assume we want to create a variant on the `HelloMessage` component:
+Now that we have a good starting point, let's assume we want to create a variant on the `HelloMessage` component:
 
 ```go
 // hello_message.go
@@ -124,7 +141,9 @@ Now we run go generate (in the same directory as the component itself) to genera
 go generate
 ```
 
-At this point you are done defining the component. Always re-run `go generate` after making changes to a component (you might like to setup a [watcher](https://github.com/cespare/reflex) to do just this)
+At this point you are done defining the component. Why not modify the `App` component that was generated in the `-init` step to render this component?
+
+Always re-run `go generate` after making changes to a component (you might like to setup a [watcher](https://github.com/cespare/reflex) to do just this)
 
 You can now optionally implement:
 
@@ -137,6 +156,26 @@ You can now optionally implement:
 not forgetting to re-run `go generate` after any change.
 
 See the [various examples](https://github.com/myitcv/gopherjs/wiki/Examples) for instances of these methods but take note of the [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas)
+
+### React's `.js` files
+
+By default, React's [production version `.js` files](https://facebook.github.io/react/docs/installation.html#development-and-production-versions) (`react.min.js` and `react-dom.min.js`) are bundled with a GopherJS build that references the `github.com/myitcv/gopherjs/react` package. This means you don't have to separately load React (see [the Examples Showcase `index.html` file](https://github.com/myitcv/gopherjs/blob/master/sites/examplesshowcase/index.html) for example).
+
+To bundle the development version `.js` files (which "includes many helpful warnings"), provide the build tag `debug`:
+
+```bash
+# bundle React development version .js files
+gopherjs serve --tags debug
+```
+
+To prevent any bundling at all, use the `noReactBundle` build tag:
+
+```bash
+# do not bundle React
+gopherjs serve --tags noReactBundle
+```
+
+Using this build tag obviously requires React to have been loaded separately. 
 
 ### Creating state trees with `stateGen`
 
