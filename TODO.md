@@ -12,7 +12,7 @@
   * Intrinsic components and their props types (React props are subtly different to `honnef.co/go/js/dom`)
   * React types like `SyntheticEvent` etc
 * Further work on [code generator](https://github.com/myitcv/gopherjs/wiki/Code-generator-design)
-* Create a means by which a user can init a GopherJS React app
+* Extend `reactGen -init <template>` to understand more templates than simply `minimal`
 * Deal with https://github.com/myitcv/gopherjs/wiki/General-design#intrinsic-components when we have a solution to https://github.com/gopherjs/gopherjs/issues/236
 
 ### MaybeNext
