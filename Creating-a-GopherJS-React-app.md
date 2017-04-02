@@ -35,7 +35,7 @@ Usage:  reactGen [-init <template>] [-gglog <log_level>] [-licenseFile <filepath
 
 Create yourself a new directory somewhere in your `GOPATH`; let's assume you call that directory `helloworld`. Within that directory now run:
 
-```
+```bash
 # assuming we are in /path/to/helloworld
 
 reactGen -init minimal
