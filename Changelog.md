@@ -39,4 +39,5 @@
 
 Written based on [this diff](https://github.com/myitcv/gopherjs/compare/c6a4a02106a183348900b52e1b869146fe88f9f1...master)
 
+* **Breaking change:** reimplementation of core React component props types. See description in https://github.com/myitcv/gopherjs/pull/38 for more details
 * Initial cut of `reactGen -init <template>` - [wiki](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app) updated
