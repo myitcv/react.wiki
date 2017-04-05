@@ -13,7 +13,8 @@
   * React types like `SyntheticEvent` etc
 * Further work on [code generator](https://github.com/myitcv/gopherjs/wiki/Code-generator-design)
 * Extend `reactGen -init <template>` to understand more templates than simply `minimal`
-* Deal with https://github.com/myitcv/gopherjs/wiki/General-design#intrinsic-components when we have a solution to https://github.com/gopherjs/gopherjs/issues/236
+* Reject any state or props types that are `*js.Object`-special until we are clear on the semantics of such types per https://github.com/gopherjs/gopherjs/issues/236
+* When we are clear on the semantic of https://github.com/gopherjs/gopherjs/issues/236, remove/otherwise the [conversion methods](https://github.com/myitcv/gopherjs/blob/648bf1950ae20f0ad155e4faabc276252c7f3ff9/react/gen_DivProps_reactGen.go#L16-L36) we currently generate
 
 ### MaybeNext
 
