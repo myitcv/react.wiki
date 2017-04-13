@@ -10,8 +10,11 @@ See the [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog) for notic
 
 ### Current state
 
-* Beta; API surface will change
-* Basically working with simple examples
+* All key aspects of React are covered in these bindings
+* You can create a GopherJS React-based web app, write components, run and distribute your web app
+* GopherJS React components can be integrated with existing React applications, or vice versa
+* Examples to get you started, and `reactGen -init` to create a skeleton web app
+* Beta; API surface _may_ change
 
 Please [raise issues](https://github.com/myitcv/gopherjs/issues) if you find problems
 
