@@ -1,3 +1,8 @@
+### [2017-04-13](https://github.com/myitcv/gopherjs/tree/648bf1950ae20f0ad155e4faabc276252c7f3ff9) - proper props
+
+* **Breaking change:** reimplementation of core React component props types. See description in https://github.com/myitcv/gopherjs/pull/38 for more details
+* Initial cut of `reactGen -init <template>` to help start a new GopherJS React web app - [wiki](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app) updated
+
 ### [2017-03-27](https://github.com/myitcv/gopherjs/tree/c6a4a02106a183348900b52e1b869146fe88f9f1) - more power to `go generate`
 
 * Bundle React by default - [more details](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app#creating-a-new-gopherjs-react-app). This enabled us to remove the dependency on NodeJS
@@ -37,7 +42,5 @@
 
 ### WIP - Next "release"
 
-Written based on [this diff](https://github.com/myitcv/gopherjs/compare/c6a4a02106a183348900b52e1b869146fe88f9f1...master)
+Written based on [this diff](https://github.com/myitcv/gopherjs/compare/648bf1950ae20f0ad155e4faabc276252c7f3ff9...master)
 
-* **Breaking change:** reimplementation of core React component props types. See description in https://github.com/myitcv/gopherjs/pull/38 for more details
-* Initial cut of `reactGen -init <template>` - [wiki](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app) updated
