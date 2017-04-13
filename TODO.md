@@ -1,6 +1,7 @@
 ### Next
 
 * Get resolution on these two core GopherJS issues:
+  * https://github.com/gopherjs/gopherjs/issues/617 - tighten up semantics of `$internalize`
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
   * https://github.com/gopherjs/gopherjs/issues/236 - much cleaner pattern with respect to component props (no callback required)
 * Document use of `github.com/cespare/reflex` to auto-generate
