@@ -3,7 +3,7 @@
 * Get resolution on these two core GopherJS issues:
   * https://github.com/gopherjs/gopherjs/issues/617 - tighten up semantics of `$internalize`
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
-  * https://github.com/gopherjs/gopherjs/issues/236 - much cleaner pattern with respect to component props (no callback required)
+  * https://github.com/gopherjs/gopherjs/issues/236 - for `*js.Object`-special struct types, auto-initialise the underlying `*js.Object` so that we can avoid the need for [proxy types](https://github.com/myitcv/gopherjs/blob/648bf1950ae20f0ad155e4faabc276252c7f3ff9/react/gen_PProps_reactGen.go#L16-L36)
 * Document use of `github.com/cespare/reflex` to auto-generate
 * Put together a more comprehensive example that uses `stateGen`
 * Add a third tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
