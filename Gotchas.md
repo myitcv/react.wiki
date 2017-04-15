@@ -12,7 +12,7 @@ void setState(
 
 > _`setState()` does not immediately mutate `this.state` but creates a pending state transition. Accessing `this.state` after calling this method can potentially return the existing value._
 
-There are two significant differences to these semantics in `github.com/myitcv/gopherjs/react`:
+There are two significant differences to these semantics in `myitcv.io/react`:
 
 * `SetState(...)` immediately reflects via `State()`
 * There is no shallow merge as state is a struct value. Hence to only partially update state, you need only mutate a copy of the current value:
