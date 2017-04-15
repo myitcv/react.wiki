@@ -4,7 +4,7 @@
 
 ### Assumptions
 
-Largely covered in https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app
+Largely covered in https://github.com/myitcv/react/wiki/Creating-a-GopherJS-React-app
 
 Detail to follow here 
 
