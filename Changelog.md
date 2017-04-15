@@ -1,13 +1,13 @@
-### [2017-04-13](https://github.com/myitcv/gopherjs/tree/648bf1950ae20f0ad155e4faabc276252c7f3ff9) - proper props
+### [2017-04-13](https://github.com/myitcv/react/tree/648bf1950ae20f0ad155e4faabc276252c7f3ff9) - proper props
 
-* **Breaking change:** reimplementation of core React component props types. See description in https://github.com/myitcv/gopherjs/pull/38 for more details
-* Initial cut of `reactGen -init <template>` to help start a new GopherJS React web app - [wiki](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app) updated
+* **Breaking change:** reimplementation of core React component props types. See description in https://github.com/myitcv/react/pull/38 for more details
+* Initial cut of `reactGen -init <template>` to help start a new GopherJS React web app - [wiki](https://github.com/myitcv/react/wiki/Creating-a-GopherJS-React-app) updated
 
-### [2017-03-27](https://github.com/myitcv/gopherjs/tree/c6a4a02106a183348900b52e1b869146fe88f9f1) - more power to `go generate`
+### [2017-03-27](https://github.com/myitcv/react/tree/c6a4a02106a183348900b52e1b869146fe88f9f1) - more power to `go generate`
 
-* Bundle React by default - [more details](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app#creating-a-new-gopherjs-react-app). This enabled us to remove the dependency on NodeJS
-* Initial cut of `stateGen`, a `go generate` program that helps with the creation of state trees for GopherJS React applications - [docs to follow](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app#creating-state-trees-with-stategen)
-* Fixed bug whereby [`Render` was called unconditionally](https://github.com/myitcv/gopherjs/pull/34) for state-only components when re-rendered by their parent components
+* Bundle React by default - [more details](https://github.com/myitcv/react/wiki/Creating-a-GopherJS-React-app#creating-a-new-gopherjs-react-app). This enabled us to remove the dependency on NodeJS
+* Initial cut of `stateGen`, a `go generate` program that helps with the creation of state trees for GopherJS React applications - [docs to follow](https://github.com/myitcv/react/wiki/Creating-a-GopherJS-React-app#creating-state-trees-with-stategen)
+* Fixed bug whereby [`Render` was called unconditionally](https://github.com/myitcv/react/pull/34) for state-only components when re-rendered by their parent components
 * Fixed docs around use of `gopherjs serve`
 * Examples now hosted via Github Pages
 * `<span>` and `<nav>` HTML elements added
@@ -15,24 +15,24 @@
 * Fix `.gitattributes` of project for proper detection of language etc.
 
 
-### [2017-03-15](https://github.com/myitcv/gopherjs/tree/9fe41b550ac2299624ad50aa0e90b446b198e772) - a spring in my step
+### [2017-03-15](https://github.com/myitcv/react/tree/9fe41b550ac2299624ad50aa0e90b446b198e772) - a spring in my step
 
 * Generated files now contain comments consistent with https://github.com/golang/go/issues/13560#issuecomment-277804473
 * Initial cut of an example component, `immtodoapp.TodoApp`, that uses `github.com/myitcv/immutable` to generate immutable data structures. `Examples` component also re-written to be immutable-based
-* Separated example "sites" (i.e. web apps) from the components themselves. This is now reflected in the [Examples](https://github.com/myitcv/gopherjs/wiki/Examples) wiki. Also makes it easier to copy/paste/hack any of the sites and the example components they reference.
+* Separated example "sites" (i.e. web apps) from the components themselves. This is now reflected in the [Examples](https://github.com/myitcv/react/wiki/Examples) wiki. Also makes it easier to copy/paste/hack any of the sites and the example components they reference.
 * Tidy up `_vendor` directory
 
-### [2017-03-14](https://github.com/myitcv/gopherjs/tree/c19b110f5f7b154dd37d753b44f485146fa417f7) - spring clean
+### [2017-03-14](https://github.com/myitcv/react/tree/c19b110f5f7b154dd37d753b44f485146fa417f7) - spring clean
 
 * Code cleanup and various bug fixes
-* All the [examples](https://github.com/myitcv/gopherjs/tree/master/react/examples) updated to latest best practice; updated the [live examples site](http://github.com.myitcv.gopherjs.react.examples.s3-website-eu-west-1.amazonaws.com/)
-* More code-level documentation, `go doc`-level comment updates, wiki updates (including improved instructions on [getting the examples running locally](https://github.com/myitcv/gopherjs/wiki/Examples))
-* Initial cut of `reactGen`, a `go generate` tool to help with component development - see [Creating a GopherJS React App](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app)
+* All the [examples](https://github.com/myitcv/react/tree/master/examples) updated to latest best practice; updated the live examples site
+* More code-level documentation, `go doc`-level comment updates, wiki updates (including improved instructions on [getting the examples running locally](https://github.com/myitcv/react/wiki/Examples))
+* Initial cut of `reactGen`, a `go generate` tool to help with component development - see [Creating a GopherJS React App](https://github.com/myitcv/react/wiki/Creating-a-GopherJS-React-app)
 * Support for `ComponentWillReceiveProps` lifecycle events
-* **Breaking change**: synchronous `SetState(...)` (with respect to `State()`) - see [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas)
-* Support for `Equals` methods on state and props types - see [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas) 
+* **Breaking change**: synchronous `SetState(...)` (with respect to `State()`) - see [Gotchas](https://github.com/myitcv/react/wiki/Gotchas)
+* Support for `Equals` methods on state and props types - see [Gotchas](https://github.com/myitcv/react/wiki/Gotchas) 
 
-### [2016-10-16](https://github.com/myitcv/gopherjs/tree/2944fcd25f18439d6e7db90ff71e703cd2faabe7) - Initial Release
+### [2016-10-16](https://github.com/myitcv/react/tree/2944fcd25f18439d6e7db90ff71e703cd2faabe7) - Initial Release
 
 * Initial cut of React bindings demonstrated via examples that mirror the [React JS](https://facebook.github.io/react/) homepage examples
 * The beginnings of a wiki, some examples
@@ -42,5 +42,5 @@
 
 ### WIP - Next "release"
 
-Written based on [this diff](https://github.com/myitcv/gopherjs/compare/648bf1950ae20f0ad155e4faabc276252c7f3ff9...master)
+Written based on [this diff](https://github.com/myitcv/react/compare/648bf1950ae20f0ad155e4faabc276252c7f3ff9...master)
 
