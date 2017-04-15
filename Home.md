@@ -1,12 +1,12 @@
 ### About
 
-[`github.com/myitcv/gopherjs/react`](https://godoc.org/github.com/myitcv/gopherjs/react) is a set of [GopherJS](http://www.gopherjs.org/) bindings for Facebook's [React](https://facebook.github.io/react/), a Javascript library for building user interfaces.
+[`myitcv.io/react`](https://godoc.org/myitcv.io/react) is a set of [GopherJS](http://www.gopherjs.org/) bindings for Facebook's [React](https://facebook.github.io/react/), a Javascript library for building user interfaces.
 
 ```
-go get -u github.com/myitcv/gopherjs/react
+go get -u myitcv.io/react
 ```
 
-See the [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog) for notices of significant updates.
+See the [Changelog](https://github.com/myitcv/react/wiki/Changelog) for notices of significant updates.
 
 ### Current state
 
@@ -16,22 +16,22 @@ See the [Changelog](https://github.com/myitcv/gopherjs/wiki/Changelog) for notic
 * Examples to get you started, and `reactGen -init` to create a skeleton web app
 * Beta; API surface _may_ change
 
-Please [raise issues](https://github.com/myitcv/gopherjs/issues) if you find problems
+Please [raise issues](https://github.com/myitcv/react/issues) if you find problems
 
 ### Links
 
 For consumers of the package:
 
-* [Examples](https://github.com/myitcv/gopherjs/wiki/Examples)
-* [Creating a GopherJS React app](https://github.com/myitcv/gopherjs/wiki/Creating-a-GopherJS-React-app)
-* [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas) (including significant differences to the React API)
-* [Comparison with existing GopherJS React bindings and related work](https://github.com/myitcv/gopherjs/wiki/Comparison-with-existing-GopherJS-React-bindings-and-related-work)
+* [Examples](https://github.com/myitcv/react/wiki/Examples)
+* [Creating a GopherJS React app](https://github.com/myitcv/react/wiki/Creating-a-GopherJS-React-app)
+* [Gotchas](https://github.com/myitcv/react/wiki/Gotchas) (including significant differences to the React API)
+* [Comparison with existing GopherJS React bindings and related work](https://github.com/myitcv/react/wiki/Comparison-with-existing-GopherJS-React-bindings-and-related-work)
 
 For developers of this package:
 
-* [General design](https://github.com/myitcv/gopherjs/wiki/General-design) - random thoughts about the design of this package
-* [Code generator design](https://github.com/myitcv/gopherjs/wiki/Code-generator-design) - brainstorming the workings of the code generation step
-* [TODO](https://github.com/myitcv/gopherjs/wiki/TODO) - a rough list of things to work on next
+* [General design](https://github.com/myitcv/react/wiki/General-design) - random thoughts about the design of this package
+* [Code generator design](https://github.com/myitcv/react/wiki/Code-generator-design) - brainstorming the workings of the code generation step
+* [TODO](https://github.com/myitcv/react/wiki/TODO) - a rough list of things to work on next
 
 ### Credits
 
