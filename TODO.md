@@ -3,7 +3,7 @@
 * Get resolution on these two core GopherJS issues:
   * https://github.com/gopherjs/gopherjs/issues/617 - tighten up semantics of `$internalize`
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
-  * https://github.com/gopherjs/gopherjs/issues/236 - for `*js.Object`-special struct types, auto-initialise the underlying `*js.Object` so that we can avoid the need for [proxy types](https://github.com/myitcv/gopherjs/blob/648bf1950ae20f0ad155e4faabc276252c7f3ff9/react/gen_PProps_reactGen.go#L16-L36)
+  * https://github.com/gopherjs/gopherjs/issues/236 - for `*js.Object`-special struct types, auto-initialise the underlying `*js.Object` so that we can avoid the need for [proxy types](https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36)
 * Document use of `github.com/cespare/reflex` to auto-generate
 * Put together a more comprehensive example that uses `stateGen`
 * Add a third tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
@@ -12,7 +12,7 @@
 * Complete definition of:
   * Intrinsic components and their props types (React props are subtly different to `honnef.co/go/js/dom`)
   * React types like `SyntheticEvent` etc
-* Further work on [code generator](https://github.com/myitcv/gopherjs/wiki/Code-generator-design)
+* Further work on [code generator](https://github.com/myitcv/react/wiki/Code-generator-design)
 * Extend `reactGen -init <template>` to understand more templates than simply `minimal`
 * Reject any state or props types that are `*js.Object`-special until we are clear on the semantics of such types per https://github.com/gopherjs/gopherjs/issues/236
 * When we are clear on the semantic of https://github.com/gopherjs/gopherjs/issues/236, remove/otherwise the [conversion methods](https://github.com/myitcv/gopherjs/blob/648bf1950ae20f0ad155e4faabc276252c7f3ff9/react/gen_DivProps_reactGen.go#L16-L36) we currently generate
