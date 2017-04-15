@@ -5,9 +5,9 @@ First verify that you can install the `reactGen` generator and it is on your `PA
 
 ```bash
 # only if your PATH is not already correct
-export PATH="$(dirname $(go list -f '{{.Target}}' github.com/myitcv/gopherjs/cmd/reactGen)):$PATH"
+export PATH="$(dirname $(go list -f '{{.Target}}' myitcv.io/react/cmd/reactGen)):$PATH"
 
-go install github.com/myitcv/gopherjs/cmd/reactGen
+go install myitcv.io/react/cmd/reactGen
 ```
 
 Then:
@@ -50,7 +50,7 @@ go list
 should output the import path of the app we have just created. Your output will be different, but here is the output for the [sample helloworld](http://blog.myitcv.org.uk/gopherjs_examples_sites/helloworld/):
 
 ```
-github.com/myitcv/gopherjs/sites/helloworld
+myitcv.io/react/examples/sites/helloworld
 ```
 
 If this doesn't result in any errors, we're all set. So let's serve the app:
@@ -65,7 +65,7 @@ and then navigate to:
 echo "http://localhost:8080/$(go list)"
 ```
 
-(which evaluates to `http://localhost:8080/github.com/myitcv/gopherjs/sites/helloworld` for the sample)
+(which evaluates to `http://localhost:8080/myitcv.io/react/examples/sites/helloworld` for the sample)
 
 ### Writing components
 
@@ -77,7 +77,7 @@ Now that we have a good starting point, let's assume we want to create a variant
 package hellomessage
 
 import (
-	"github.com/myitcv/gopherjs/react"
+	"myitcv.io/react"
 )
 
 //go:generate reactGen
@@ -155,11 +155,11 @@ You can now optionally implement:
 
 not forgetting to re-run `go generate` after any change.
 
-See the [various examples](https://github.com/myitcv/gopherjs/wiki/Examples) for instances of these methods but take note of the [Gotchas](https://github.com/myitcv/gopherjs/wiki/Gotchas)
+See the [various examples](https://github.com/myitcv/react/wiki/Examples) for instances of these methods but take note of the [Gotchas](https://github.com/myitcv/react/wiki/Gotchas)
 
 ### React's `.js` files
 
-By default, React's [production version `.js` files](https://facebook.github.io/react/docs/installation.html#development-and-production-versions) (`react.min.js` and `react-dom.min.js`) are bundled with a GopherJS build that references the `github.com/myitcv/gopherjs/react` package. This means you don't have to separately load React (see [the Examples Showcase `index.html` file](https://github.com/myitcv/gopherjs/blob/master/sites/examplesshowcase/index.html) for example).
+By default, React's [production version `.js` files](https://facebook.github.io/react/docs/installation.html#development-and-production-versions) (`react.min.js` and `react-dom.min.js`) are bundled with a GopherJS build that references the `myitcv.io/react` package. This means you don't have to separately load React (see [the Examples Showcase `index.html` file](https://github.com/myitcv/react/blob/master/examples/sites/examplesshowcase/index.html) for example).
 
 To bundle the development version `.js` files (which "includes many helpful warnings"), provide the build tag `debug`:
 
