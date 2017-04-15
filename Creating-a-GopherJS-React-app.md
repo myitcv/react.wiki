@@ -4,7 +4,13 @@
 First verify that you can install the `reactGen` generator and it is on your `PATH`:
 
 ```bash
-# only if your PATH is not already correct
+go get -u myitcv.io/react/...
+
+# amend GOPATH and PATH to use the vendored code
+export GOPATH="$(go list -f '{{.Dir}}' myitcv.io/react)/_vendor:$GOPATH"
+export PATH="$(go list -f '{{.Dir}}' myitcv.io/react)/_vendor/bin:$PATH"
+
+# amend PATH for reactGen
 export PATH="$(dirname $(go list -f '{{.Target}}' myitcv.io/react/cmd/reactGen)):$PATH"
 
 go install myitcv.io/react/cmd/reactGen
