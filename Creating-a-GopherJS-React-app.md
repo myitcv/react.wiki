@@ -25,8 +25,12 @@ reactGen -help
 should show you the options to `reactGen`, something like:
 
 ```
-Usage:  reactGen [-init <template>] [-gglog <log_level>] [-licenseFile <filepath>]
+Usage:
+        reactGen [-init <template>]
+        reactGen [-gglog <log_level>] [-licenseFile <filepath>] [-core]
 
+  -core
+        indicates we are generating for a core component (only do props expansion)
   -gglog string
         log level; one of info, warning, error, fatal (default "fatal")
   -init value
