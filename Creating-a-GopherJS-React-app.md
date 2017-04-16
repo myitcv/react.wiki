@@ -4,9 +4,10 @@
 First verify that you can install the `reactGen` generator and it is on your `PATH`:
 
 ```bash
+go get -u github.com/gopherjs/gopherjs
 go get -u myitcv.io/react/...
 
-# amend PATH for reactGen
+# amend PATH for gopherjs and reactGen
 export PATH="$(dirname $(go list -f '{{.Target}}' myitcv.io/react/cmd/reactGen)):$PATH"
 
 go install myitcv.io/react/cmd/reactGen
