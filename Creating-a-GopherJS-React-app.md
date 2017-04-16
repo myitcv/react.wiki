@@ -49,19 +49,7 @@ cd $_
 reactGen -init minimal
 ```
 
-Now let's verify everything is working. Let's first confirm our app will be visible to GopherJS:
-
-```
-go list
-```
-
-should output the import path of the app we have just created. Your output will be different, but here is the output for the [sample helloworld](http://blog.myitcv.org.uk/gopherjs_examples_sites/helloworld/):
-
-```
-myitcv.io/react/examples/sites/helloworld
-```
-
-If this doesn't result in any errors, we're all set. So let's serve the app:
+Let's serve the template app:
 
 ```
 gopherjs serve
@@ -70,10 +58,10 @@ gopherjs serve
 and then navigate to:
 
 ```
-echo "http://localhost:8080/$(go list)"
+echo "http://localhost:8080/example.com/helloworld"
 ```
 
-(which evaluates to `http://localhost:8080/myitcv.io/react/examples/sites/helloworld` for the sample)
+(which evaluates to `http://localhost:8080/example.com/helloworld` for the sample)
 
 ### Writing components
 
