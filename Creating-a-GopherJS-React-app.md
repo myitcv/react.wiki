@@ -41,7 +41,10 @@ Usage:
 Create yourself a new directory somewhere in your `GOPATH`; let's assume you call that directory `helloworld`. Within that directory now run:
 
 ```bash
-# assuming we are in /path/to/helloworld
+mkdir -p $GOPATH/src/example.com/helloworld
+cd $_
+
+# now we are in $GOPATH/src/example.com/helloworld
 
 reactGen -init minimal
 ```
