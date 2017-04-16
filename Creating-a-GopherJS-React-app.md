@@ -44,8 +44,6 @@ Create yourself a new directory somewhere in your `GOPATH`; let's assume you cal
 mkdir -p $GOPATH/src/example.com/helloworld
 cd $_
 
-# now we are in $GOPATH/src/example.com/helloworld
-
 reactGen -init minimal
 ```
 
@@ -55,13 +53,7 @@ Let's serve the template app:
 gopherjs serve
 ```
 
-and then navigate to:
-
-```
-echo "http://localhost:8080/example.com/helloworld"
-```
-
-(which evaluates to `http://localhost:8080/example.com/helloworld` for the sample)
+and then navigate to [http://localhost:8080/example.com/helloworld](http://localhost:8080/example.com/helloworld)
 
 ### Writing components
 
