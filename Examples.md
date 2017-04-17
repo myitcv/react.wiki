@@ -46,8 +46,3 @@ Each of the sites under [`sites/`](https://github.com/myitcv/react/tree/master/e
 * [http://localhost:8080/myitcv.io/react/examples/sites/todoapp/](http://localhost:8080/myitcv.io/react/examples/sites/todoapp/)
 * [http://localhost:8080/myitcv.io/react/examples/sites/immtodoapp/](http://localhost:8080/myitcv.io/react/examples/sites/immtodoapp/)
 * [http://localhost:8080/myitcv.io/react/examples/sites/markdowneditor/](http://localhost:8080/myitcv.io/react/examples/sites/markdowneditor/)
-
-
-### Creating a GopherJS React application
-
-See [here](https://github.com/myitcv/react/wiki/Creating-a-GopherJS-React-app)
