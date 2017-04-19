@@ -165,6 +165,17 @@ gopherjs serve --tags noReactBundle
 
 Using this build tag obviously requires React to have been loaded separately. 
 
+### Using Preact instead of React
+
+Initial support for [Preact](https://github.com/developit/preact) is provided via [`preact-compat`](https://github.com/developit/preact-compat) (for now). To use Preact instead of React, simply provide the `preact` build tag:
+
+```bash
+# bundle Preact instead of React
+gopherjs serve --tags preact
+```
+
+Thanks to [@developit](https://github.com/developit) for the pointers on `preact-compat` and [@tj](https://github.com/tj) for the initial inspiration to look into Preact.
+
 ### Creating state trees with `stateGen`
 
 _Notes on `stateGen` to follow_
