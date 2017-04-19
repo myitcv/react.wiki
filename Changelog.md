@@ -1,3 +1,8 @@
+### [2017-04-19](https://github.com/myitcv/react/tree/36502b5a38a18df3e5b5932f8f1756d55c5666bc) - moved to `myitcv.io/react`
+
+* **Breaking change:** moved package to `myitcv.io/react`
+* Use [Highlight.js](https://highlightjs.org/) to highlight code in the [examples showcase](http://blog.myitcv.io/gopherjs_examples_sites/examplesshowcase/)
+
 ### [2017-04-13](https://github.com/myitcv/react/tree/648bf1950ae20f0ad155e4faabc276252c7f3ff9) - proper props
 
 * **Breaking change:** reimplementation of core React component props types. See description in https://github.com/myitcv/react/pull/38 for more details
@@ -42,5 +47,5 @@
 
 ### WIP - Next "release"
 
-Written based on [this diff](https://github.com/myitcv/react/compare/648bf1950ae20f0ad155e4faabc276252c7f3ff9...master)
+Written based on [this diff](https://github.com/myitcv/react/compare/36502b5a38a18df3e5b5932f8f1756d55c5666bc...master)
 
