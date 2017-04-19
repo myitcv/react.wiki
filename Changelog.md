@@ -1,4 +1,4 @@
-### [2017-04-19](https://github.com/myitcv/react/tree/2f124c2f9ba19d5899f6040d4860458746dc6736) - moved to `myitcv.io/react`
+### [2017-04-19](https://github.com/myitcv/react/tree/827b0efd23aab5fb50b528f6204d5d89e2db7272) - moved to `myitcv.io/react`
 
 * **Breaking change:** moved package to [`myitcv.io/react`](https://myitcv.io/react)
 * Use [Highlight.js](https://highlightjs.org/) to highlight code in the [examples showcase](http://blog.myitcv.io/gopherjs_examples_sites/examplesshowcase/)
@@ -48,5 +48,5 @@
 
 ### WIP - Next "release"
 
-Written based on [this diff](https://github.com/myitcv/react/compare/2f124c2f9ba19d5899f6040d4860458746dc6736...master)
+Written based on [this diff](https://github.com/myitcv/react/compare/827b0efd23aab5fb50b528f6204d5d89e2db7272...master)
 
