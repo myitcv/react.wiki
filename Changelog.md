@@ -50,3 +50,4 @@
 
 Written based on [this diff](https://github.com/myitcv/react/compare/827b0efd23aab5fb50b528f6204d5d89e2db7272...master)
 
+* Initial cut of [CSS](https://godoc.org/myitcv.io/react#CSS) support for core HTML components
