@@ -4,8 +4,15 @@
   * https://github.com/gopherjs/gopherjs/issues/617 - tighten up semantics of `$internalize`
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
   * https://github.com/gopherjs/gopherjs/issues/236 - for `*js.Object`-special struct types, auto-initialise the underlying `*js.Object` so that we can avoid the need for [proxy types](https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36)
+* Move from events being a function type to being interface types, e.g. 
+
+```go
+type OnChange interface {
+    OnChange(e *SyntheticEvent)
+}
+```
+
 * Support within `reactGen` for receiving a pointer to props in a constructor (effectively when props for a user-defined component are optional)
-* Support for `style` attribute
 * Remove the _horrendous_ amounts of duplication in the examples showcase
 * Document use of `github.com/cespare/reflex` to wrap `go generate`
 * Put together a more comprehensive example that uses `stateGen`
@@ -15,6 +22,7 @@
 * Complete definition of:
   * Intrinsic components and their props types (React props are subtly different to `honnef.co/go/js/dom`)
   * React types like `SyntheticEvent` etc
+  * `CSS` type
 * Further work on [code generator](https://github.com/myitcv/react/wiki/Code-generator-design)
 * Extend `reactGen -init <template>` to understand more templates than simply `minimal`
 * Reject any state or props types that are `*js.Object`-special until we are clear on the semantics of such types per https://github.com/gopherjs/gopherjs/issues/236
