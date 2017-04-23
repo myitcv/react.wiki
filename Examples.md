@@ -7,6 +7,7 @@
 * [`todoapp.TodoApp`](http://blog.myitcv.io/gopherjs_examples_sites/todoapp/) (_standalone_) - demonstrates the use of state and event handling, but also the problems of having a non-comparable state struct type
 * [`immtodoapp.TodoApp`](http://blog.myitcv.io/gopherjs_examples_sites/immtodoapp/) (_standalone_) - a reimplementation of `todoapp.TodoApp` using immutable data structures
 * [`markdowneditor.MarkdownEditor`](http://blog.myitcv.io/gopherjs_examples_sites/markdowneditor/) (_standalone_) - demonstrates the use of an external Javascript library.
+* [`Latency`](http://blog.myitcv.io/gopherjs_examples_sites/latency/) (_standalone_) - a component-based version of [TJ Holowaychuk's](http://tjholowaychuk.com/) [Latency Tools](https://latency.apex.sh/).
 
 Each of these examples are separate web applications, the source for which can be found [here](https://github.com/myitcv/react/tree/master/examples/sites).
 
@@ -46,3 +47,4 @@ Each of the sites under [`sites/`](https://github.com/myitcv/react/tree/master/e
 * [http://localhost:8080/myitcv.io/react/examples/sites/todoapp/](http://localhost:8080/myitcv.io/react/examples/sites/todoapp/)
 * [http://localhost:8080/myitcv.io/react/examples/sites/immtodoapp/](http://localhost:8080/myitcv.io/react/examples/sites/immtodoapp/)
 * [http://localhost:8080/myitcv.io/react/examples/sites/markdowneditor/](http://localhost:8080/myitcv.io/react/examples/sites/markdowneditor/)
+* [http://localhost:8080/myitcv.io/react/examples/sites/latency/](http://localhost:8080/myitcv.io/react/examples/sites/latency/)
