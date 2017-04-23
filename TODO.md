@@ -4,14 +4,6 @@
   * https://github.com/gopherjs/gopherjs/issues/617 - tighten up semantics of `$internalize`
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
   * https://github.com/gopherjs/gopherjs/issues/236 - for `*js.Object`-special struct types, auto-initialise the underlying `*js.Object` so that we can avoid the need for [proxy types](https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36)
-* Move from events being a function type to being interface types, e.g. 
-
-```go
-type OnChange interface {
-    OnChange(e *SyntheticEvent)
-}
-```
-
 * Support within `reactGen` for receiving a pointer to props in a constructor (effectively when props for a user-defined component are optional)
 * Remove the _horrendous_ amounts of duplication in the examples showcase
 * Document use of `github.com/cespare/reflex` to wrap `go generate`
