@@ -38,13 +38,4 @@ cd "$(go list -f '{{.Dir}}' myitcv.io/react)/examples/sites"
 gopherjs serve
 ```
 
-Each of the sites under [`sites/`](https://github.com/myitcv/react/tree/master/examples/sites) are now available: 
-
-* [http://localhost:8080/myitcv.io/react/examples/sites/examplesshowcase/](http://localhost:8080/myitcv.io/react/examples/sites/examplesshowcase/)
-* [http://localhost:8080/myitcv.io/react/examples/sites/helloworld/](http://localhost:8080/myitcv.io/react/examples/sites/helloworld/)
-* [http://localhost:8080/myitcv.io/react/examples/sites/hellomessage/](http://localhost:8080/myitcv.io/react/examples/sites/hellomessage/)
-* [http://localhost:8080/myitcv.io/react/examples/sites/timer/](http://localhost:8080/myitcv.io/react/examples/sites/timer/)
-* [http://localhost:8080/myitcv.io/react/examples/sites/todoapp/](http://localhost:8080/myitcv.io/react/examples/sites/todoapp/)
-* [http://localhost:8080/myitcv.io/react/examples/sites/immtodoapp/](http://localhost:8080/myitcv.io/react/examples/sites/immtodoapp/)
-* [http://localhost:8080/myitcv.io/react/examples/sites/markdowneditor/](http://localhost:8080/myitcv.io/react/examples/sites/markdowneditor/)
-* [http://localhost:8080/myitcv.io/react/examples/sites/latency/](http://localhost:8080/myitcv.io/react/examples/sites/latency/)
+Each of the sites under [`sites/`](https://github.com/myitcv/react/tree/master/examples/sites) are now available via http://localhost:8080/myitcv.io/react/examples/sites
