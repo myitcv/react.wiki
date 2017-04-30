@@ -22,7 +22,7 @@
 * Extend `reactGen -init <template>` to understand more templates than simply `minimal`
 * Reject any state or props types that are `*js.Object`-special until we are clear on the semantics of such types per https://github.com/gopherjs/gopherjs/issues/236
 * When we are clear on the semantic of https://github.com/gopherjs/gopherjs/issues/236, remove/otherwise the [conversion methods](https://github.com/myitcv/gopherjs/blob/648bf1950ae20f0ad155e4faabc276252c7f3ff9/react/gen_DivProps_reactGen.go#L16-L36) we currently generate
-* Ensure I have the proper license files included for React, Preact etc.
+* Ensure I have the proper license files included for React, Preact, https://github.com/simonwhitaker/github-fork-ribbon-css etc.
 * Create a first cut of `reactVet` (and `reactLint`), a tool to statically catch correctness problems in GopherJS React applications
   * Ensure that arguments to `DangerouslyInnerHTML` are constant strings (similarly ensure this is the case for `react.JSX` or whatever solution comes out of the point above)
   * Include an example vet rule that errors on nested of `<p>` tags (for example)
