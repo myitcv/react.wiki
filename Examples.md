@@ -8,7 +8,7 @@
 * [`immtodoapp.TodoApp`](http://blog.myitcv.io/gopherjs_examples_sites/immtodoapp/) - a reimplementation of `todoapp.TodoApp` using immutable data structures
 * [`markdowneditor.MarkdownEditor`](http://blog.myitcv.io/gopherjs_examples_sites/markdowneditor/) - demonstrates the use of an external Javascript library.
 * [`Latency`](http://blog.myitcv.io/gopherjs_examples_sites/latency/) - a component-based version of [TJ Holowaychuk's](http://tjholowaychuk.com/) [Latency Tools](https://latency.apex.sh/).
-* [Global State Examples](http://blog.myitcv.io/gopherjs_examples_sites/globalstate/) - a simple example that demonstrates using [`stateGen`](https://github.com/myitcv/react/tree/master/cmd/stateGen) to create a global state tree that is shared between components.
+* [Global State Example](http://blog.myitcv.io/gopherjs_examples_sites/globalstate/) - a simple example that demonstrates using [`stateGen`](https://github.com/myitcv/react/tree/master/cmd/stateGen) to create a global state tree that is shared between components.
 
 Each of these examples are separate web applications, the source for which can be found [here](https://github.com/myitcv/react/tree/master/examples/sites).
 
