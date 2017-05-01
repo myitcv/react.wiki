@@ -1,6 +1,6 @@
 ### Next
 
-* Get resolution on these two core GopherJS issues:
+* Get resolution on these three core GopherJS issues:
   * https://github.com/gopherjs/gopherjs/issues/617 - tighten up semantics of `$internalize`
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
   * https://github.com/gopherjs/gopherjs/issues/236 - for `*js.Object`-special struct types, auto-initialise the underlying `*js.Object` so that we can avoid the need for [proxy types](https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36)
