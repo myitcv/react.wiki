@@ -13,7 +13,7 @@
 * Examples:
   * Using local storage
   * ...
-* Add a third tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
+* Add a another tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
 * Complete documentation of the code
 * Complete `lint` of the code
 * Complete definition of:
