@@ -6,7 +6,7 @@
   * https://github.com/gopherjs/gopherjs/issues/236 - for `*js.Object`-special struct types, auto-initialise the underlying `*js.Object` so that we can avoid the need for [proxy types](https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36)
 * Contribute to https://github.com/tastejs/todomvc-app-template/
 * Incorporate some ideas from http://reagent-project.github.io/
-* https://github.com/myitcv/react/issues/64
+* Design a better pattern for inlining constant blocks of HTML: https://github.com/myitcv/react/issues/64
 * Support within `reactGen` for receiving a pointer to props in a constructor (effectively when props for a user-defined component are optional)
 * Remove the _horrendous_ amounts of duplication in the examples showcase
 * Document use of `github.com/cespare/reflex` to wrap `go generate`
