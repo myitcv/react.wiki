@@ -32,7 +32,3 @@
 ### MaybeNext
 
 * [React Native](https://facebook.github.io/react-native/) package and examples
-
-### Unplanned
-
-* Some form of JSX-like support; anything from a basic version which processes valid Go-code and generates helpers based on specially identified raw string literals, to the super advanced/hard compiler-level changes where `gopherjs` understands JSX-like code amongst regular Go code (clearly this then has an impact on other tools)
