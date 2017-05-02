@@ -1,9 +1,10 @@
 ### Next
 
-* Get resolution on these core GopherJS issues:
+* Get resolution on these core GopherJS issues (in order of criticalness/importance):
   * https://github.com/gopherjs/gopherjs/issues/617 - tighten up semantics of `$internalize`
+  * https://github.com/gopherjs/gopherjs/issues/633 - explicit `*js.Object-special` struct types
+  * https://github.com/gopherjs/gopherjs/issues/634 - implicit Object instantiation for `*js.Obect-special` struct types (so that we can avoid the need for [proxy types](https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36))
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
-  * https://github.com/gopherjs/gopherjs/issues/236 - for `*js.Object`-special struct types, auto-initialise the underlying `*js.Object` so that we can avoid the need for [proxy types](https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36)
 * Contribute to https://github.com/tastejs/todomvc-app-template/
 * Incorporate some ideas from http://reagent-project.github.io/
 * Design a better pattern for inlining constant blocks of HTML: https://github.com/myitcv/react/issues/64
