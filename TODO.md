@@ -7,7 +7,8 @@
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
 * Design a better pattern for inlining constant blocks of HTML: https://github.com/myitcv/react/issues/64
 * A first cut of `reactVet` (and `reactLint`), a tool to statically catch correctness problems in GopherJS React applications
-  * Ensure that arguments to `DangerouslyInnerHTML` and `jsx.(HTML|Markdown)` are constant strings
+  * Ensure that string constants to `jsx.*` functions can actually be parsed (avoids runtime errors)
+  * Ensure that arguments to `DangerouslyInnerHTML` are constant strings - think this makes sense?
   * Include an example vet rule that errors on nested of `<p>` tags (for example) - base this rule (and related others) on [permitted content rules](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements) (there is probably a formal encoding of these somewhere?)
 * Contribute to https://github.com/tastejs/todomvc-app-template/
 * Incorporate some ideas from http://reagent-project.github.io/
