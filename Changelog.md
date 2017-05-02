@@ -5,7 +5,7 @@
 * By kind permission of @tj, included a basic component-based version of his [Latency Checker](http://blog.myitcv.io/gopherjs_examples_sites/latency/) as an example
 * Include Github source ribbon links on all example pages for convenience
 * First cut of an [global state example app](http://blog.myitcv.io/gopherjs_examples_sites/globalstate/) that uses [`stateGen`](https://github.com/myitcv/react/tree/master/cmd/stateGen): [#61](https://github.com/myitcv/react/pull/61)
-* First cut of JSX-like support. All components needing constant blocks of HTML updated to use `jsx.HTML`, `jsx.HTMLElem` or `jsx.Markdown` (see the [latency checker for example](https://github.com/myitcv/react/blob/890c91fce3c81cc2fec2d58a78d20d8a44ff9e67/examples/sites/latency/latency.go#L78-L83)):  [#65](https://github.com/myitcv/react/pull/65)
+* First cut of JSX-like support. All components needing constant blocks of HTML updated to use `jsx.HTML`, `jsx.HTMLElem` or `jsx.Markdown` (see the [latency checker for example](https://github.com/myitcv/react/blob/890c91fce3c81cc2fec2d58a78d20d8a44ff9e67/examples/sites/latency/latency.go#L78-L83)). Also includes a first cut of `reactVet` to ensure correct usage of `myitcv.io/react/jsx`:  [#65](https://github.com/myitcv/react/pull/65)
 
 ### [2017-04-19](https://github.com/myitcv/react/tree/827b0efd23aab5fb50b528f6204d5d89e2db7272) - moved to `myitcv.io/react`
 
