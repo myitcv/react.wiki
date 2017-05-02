@@ -6,6 +6,9 @@
   * https://github.com/gopherjs/gopherjs/issues/634 - implicit Object instantiation for `*js.Obect-special` struct types (so that we can avoid the need for [proxy types](https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36))
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
 * Design a better pattern for inlining constant blocks of HTML: https://github.com/myitcv/react/issues/64
+* A first cut of `reactVet` (and `reactLint`), a tool to statically catch correctness problems in GopherJS React applications
+  * Ensure that arguments to `DangerouslyInnerHTML` and `jsx.(HTML|Markdown)` are constant strings
+  * Include an example vet rule that errors on nested of `<p>` tags (for example) - base this rule (and related others) on [permitted content rules](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements) (there is probably a formal encoding of these somewhere?)
 * Contribute to https://github.com/tastejs/todomvc-app-template/
 * Incorporate some ideas from http://reagent-project.github.io/
 * Support within `reactGen` for receiving a pointer to props in a constructor (effectively when props for a user-defined component are optional)
@@ -26,9 +29,7 @@
 * Reject any state or props types that are `*js.Object`-special until we are clear on the semantics of such types per https://github.com/gopherjs/gopherjs/issues/236
 * When we are clear on the semantic of https://github.com/gopherjs/gopherjs/issues/236, remove/otherwise the [conversion methods](https://github.com/myitcv/gopherjs/blob/648bf1950ae20f0ad155e4faabc276252c7f3ff9/react/gen_DivProps_reactGen.go#L16-L36) we currently generate
 * Ensure I have the proper license files included for React, Preact, https://github.com/simonwhitaker/github-fork-ribbon-css etc.
-* Create a first cut of `reactVet` (and `reactLint`), a tool to statically catch correctness problems in GopherJS React applications
-  * Ensure that arguments to `DangerouslyInnerHTML` are constant strings (similarly ensure this is the case for `react.JSX` or whatever solution comes out of the point above)
-  * Include an example vet rule that errors on nested of `<p>` tags (for example)
+
 
 ### MaybeNext
 
