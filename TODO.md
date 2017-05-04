@@ -11,6 +11,9 @@
   * Ensure that arguments to `DangerouslyInnerHTML` are constant strings - think this makes sense?
   * Include an example vet rule that errors on nested of `<p>` tags (for example) - base this rule (and related others) on [permitted content rules](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements) (there is probably a formal encoding of these somewhere?)
 * Investigate alternative for CSS support: https://github.com/gu-io/gu/tree/master/trees/css
+* Lifecycle explanation
+  * Add another tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
+  * Create a sequence diagram that explains the lifecycle of components, props changes, state changes etc
 * Contribute to https://github.com/tastejs/todomvc-app-template/
 * Incorporate some ideas from http://reagent-project.github.io/
 * Support within `reactGen` for receiving a pointer to props in a constructor (effectively when props for a user-defined component are optional)
@@ -19,7 +22,6 @@
 * Examples:
   * Using local storage
   * ...
-* Add another tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
 * Complete documentation of the code
 * Complete `lint` of the code
 * Complete definition of:
