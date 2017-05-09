@@ -124,7 +124,7 @@ func (r *HelloMessageDef) Render() Element {
 }
 ```
 
-Now we run go generate (in the same directory as the component itself) to generate helper methods:
+Now we run `go generate` (in the same directory as the component itself) to generate helper methods:
 
 ```bash
 go generate
@@ -132,7 +132,23 @@ go generate
 
 At this point you are done defining the component. Why not modify the `App` component that was generated in the `-init` step to render this component?
 
-Always re-run `go generate` after making changes to a component (you might like to setup a [watcher](https://github.com/cespare/reflex) to do just this)
+### `go generate` and `reactGen`
+
+The `//go:generate` directives in the example above tell `go generate` to call `reactGen`. `reactGen` works on a package-by-package basis, finds all components you have declared in that package, and automatically generates the required helper methods/code for those components to work with `myitcv.io/react`. In many respects, you can consider the components you declare as templates that `reactGen` then completes for you. Take a look at the [generated `Timer` code for example](https://github.com/myitcv/react/blob/58cf02dd8ed23f6d62ca8c2470d7de69338d634b/examples/timer/gen_Timer_reactGen.go). 
+
+You therefore need to re-run `go generate` (which in turn calls `reactGen`) regularly to ensure the generated files are up-to-date.
+
+Running `go generate` manually is painful, hence it's useful to use a "watcher" tool like [`reflex`](https://github.com/cespare/reflex) to run `go generate` whenever a file changes. The following command "watches" all files in and below the current directory and runs `go generate` when a change is detected:
+
+```bash
+reflex go generate ./...
+```
+
+See the [reflex documentation](https://github.com/cespare/reflex) for more information.
+
+_**TODO**: optimise the use of `reflex` to only re-run `go generate` on the directory containing the changed file(s)._
+
+### Other lifecycle methods
 
 You can now optionally implement:
 
@@ -141,8 +157,6 @@ You can now optionally implement:
 * `ComponentWillReceiveProps(...)`
 * `GetInitialState() ...`
 * `ComponentWillUnmount()`
-
-not forgetting to re-run `go generate` after any change.
 
 See the [various examples](https://github.com/myitcv/react/wiki/Examples) for instances of these methods but take note of the [Gotchas](https://github.com/myitcv/react/wiki/Gotchas)
 
