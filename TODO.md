@@ -7,8 +7,9 @@
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
 * Create components for all the HTML 5 elements https://www.w3.org/TR/html5/index.html#elements-1
 * Design a better pattern for inlining constant blocks of HTML: https://github.com/myitcv/react/issues/64
-* Extend `reactGen`:
-  * Ensure that there is no state defined on a component (it should effectively be bare)
+* Clarify component definitions details:
+  * Document why they cannot have state (link to lifecycle explanation)
+  * Update `reactGen` to ensure that there is no state defined on a component (it should effectively be bare)
 * A first cut of `reactVet` (and `reactLint`), a tool to statically catch correctness problems in GopherJS React applications
   * Ensure that string constants to `jsx.*` functions can actually be parsed (avoids runtime errors)
   * Ensure that arguments to `DangerouslyInnerHTML` are constant strings - think this makes sense?
