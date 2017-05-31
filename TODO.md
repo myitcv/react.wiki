@@ -15,6 +15,7 @@
 * Lifecycle explanation
   * Add another tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
   * Create a sequence diagram that explains the lifecycle of components, props changes, state changes etc
+* Evaluate whether component definition and props types can collapse into one in some way shape or form
 * Demo use of [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) extension
 * Contribute to https://github.com/tastejs/todomvc-app-template/
 * Incorporate some ideas from http://reagent-project.github.io/
