@@ -39,7 +39,7 @@
 * Reject any state or props types that are `*js.Object`-special until we are clear on the semantics of such types per https://github.com/gopherjs/gopherjs/issues/236
 * When we are clear on the semantic of https://github.com/gopherjs/gopherjs/issues/236, remove/otherwise the [conversion methods](https://github.com/myitcv/gopherjs/blob/648bf1950ae20f0ad155e4faabc276252c7f3ff9/react/gen_DivProps_reactGen.go#L16-L36) we currently generate
 * Ensure I have the proper license files included for React, Preact, https://github.com/simonwhitaker/github-fork-ribbon-css etc.
-
+* `componentWillReceiveProps` is [documented](https://facebook.github.io/react/docs/react-component.html#componentwillreceiveprops) as follows: _"is invoked before a mounted component receives new props."_ The wording is [not, however, entirely accurate/precise](https://github.com/facebook/react/issues/3610). `componentWillReceiveProps` is called for a mounted component whenever the parent component re-renders (note this does not imply the component will actually `render`, just that the parent component itself has re-rendered), irrespective of whether the props have changed. This covers the case of no props, props not having changed and props having changed. The slightly loose documentation, plus [this gotcha](https://github.com/myitcv/react/wiki/Gotchas#no-requirement-for-shouldcomponentupdate), means that it's slightly weird for us to ever get a callback via `componentWillReceiveProps` if the props haven't actually changed according to struct value comparison. This probably needs to be addressed
 
 ### MaybeNext
 
