@@ -7,6 +7,11 @@
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
 * Create components for all the HTML 5 elements https://www.w3.org/TR/html5/index.html#elements-1
 * Design a better pattern for inlining constant blocks of HTML: https://github.com/myitcv/react/issues/64
+* Add tests for:
+  * Lifecycle behaviour and ordering
+  * That `SetState()` is synchronous everywhere it's valid to call `State()`
+  * Expectations of when re-rendering should happen
+  * ...
 * Clarify component definitions details:
   * Document why they cannot have state (link to lifecycle explanation)
   * Update `reactGen` to ensure that there is no state defined on a component (it should effectively be bare)
