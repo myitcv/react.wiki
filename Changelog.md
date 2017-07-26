@@ -59,3 +59,6 @@
 
 Written based on [this diff](https://github.com/myitcv/react/compare/890c91fce3c81cc2fec2d58a78d20d8a44ff9e67...master)
 
+* **Breaking change**: introduction of element types to complement component definitions. See https://github.com/myitcv/react/pull/73 for more detail
+* Add various missing HTML element: `<h4>`, `<i>`, `<footer>`, `<img>`
+* Add blog examples to repo so we can be sure they compile
