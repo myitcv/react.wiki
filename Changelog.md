@@ -1,3 +1,9 @@
+### [2017-05-02](https://github.com/myitcv/react/tree/2b435e4552cdb6a5dceaa7db9da952c871630c7e) - creating gophers for fun
+
+* **Breaking change**: introduction of element types to complement component definitions. See https://github.com/myitcv/react/pull/73 for more detail
+* Add various missing HTML element: `<h4>`, `<i>`, `<footer>`, `<img>`
+* Add blog examples to repo so we can be sure they compile
+
 ### [2017-05-02](https://github.com/myitcv/react/tree/890c91fce3c81cc2fec2d58a78d20d8a44ff9e67) - CSS, `stateGen` and JSX goodies
 
 * Initial cut of [CSS](https://godoc.org/myitcv.io/react#CSS) support for core HTML components
@@ -57,8 +63,5 @@
 
 ### WIP - Next "release"
 
-Written based on [this diff](https://github.com/myitcv/react/compare/890c91fce3c81cc2fec2d58a78d20d8a44ff9e67...master)
+Written based on [this diff](https://github.com/myitcv/react/compare/2b435e4552cdb6a5dceaa7db9da952c871630c7e...master)
 
-* **Breaking change**: introduction of element types to complement component definitions. See https://github.com/myitcv/react/pull/73 for more detail
-* Add various missing HTML element: `<h4>`, `<i>`, `<footer>`, `<img>`
-* Add blog examples to repo so we can be sure they compile
