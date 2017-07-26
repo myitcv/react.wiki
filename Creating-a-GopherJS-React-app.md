@@ -58,7 +58,7 @@ and then navigate to [http://localhost:8080/example.com/helloworld](http://local
 
 ### Writing components
 
-Now that we have a good starting point, let's assume we want to create a variant on the `HelloMessage` component:
+Now that we have a good starting point, let's assume we want to create a variant on the `HelloMessage` component. This component will have props and state:
 
 ```go
 // hello_message.go
@@ -72,7 +72,7 @@ import (
 //go:generate reactGen
 
 // Step 1
-// Declare a type that has (at least) an anonymous embedded react.ComponentDef 
+// Declare a type that has (at least) an anonymous embedded react.ComponentDef
 // (it can have other fields); this type must have the suffix 'Def', which corresponds to
 // 'Definition'
 //
@@ -93,42 +93,55 @@ type HelloMessageProps struct {
 type HelloMessageState struct {
 	count int
 }
+```
+
+With those definitions in place, we can now use the code generator to generate lots of helper code. We do soin the same directory as the component itself:
+
+```bash
+go generate
+```
+
+This should have created the file `gen_HelloMessage_reactGen.go`.
+
+Now we go ahead and continue adding to `hello_message.go`:
+
+```go
+// hello_message.go continued....
 
 // Step 4
-// Declare a function to create instances of the component. If your component
-// requires props to be specified, add this to the function signature. If the 
-// props are optional, use a props pointer type.
-//  
-// This function must make a call to react.BlessElement with the value that is then
-// returned.
+// Declare a function to create instances of the component, i.e. an element. If
+// your component requires props to be specified, add this to the function
+// signature. If the props are optional, use a props pointer type.
+//
+// This function call effectively wraps a call to react.CreateElement.
 //
 // Convention is that this function is given the name of the component, HelloMessage
 // in this instance. Because this component has props, we also accept these as part
 // of the constructor.
 //
-func HelloMessage(p HelloMessageProps) *HelloMessageDef {
-	res := &HelloMessageDef{}
-
-	react.BlessElement(res, p)
-
-	return res
+func HelloMessage(p HelloMessageProps) *HelloMessageElem {
+	return &HelloMessageElem{
+		Element: react.CreateElement(buildHelloMessage, nil),
+	}
 }
 
 // Step 5
 // Define a Render method on the component's pointer type
 //
-func (r *HelloMessageDef) Render() Element {
-	return Div(nil,
-		S("Hello "+r.Props().Name),
+func (r HelloMessageDef) Render() react.Element {
+	return react.Div(nil,
+		react.S("Hello "+r.Props().Name),
 	)
 }
 ```
 
-Now we run `go generate` (in the same directory as the component itself) to generate helper methods:
+Now re-run `go generate` as before. 
 
 ```bash
 go generate
 ```
+
+_There is incidentally no harm in having `go generate` run via a watcher on file changes. In fact it removes the manual step of running `go generate` so is a good idea. See below_
 
 At this point you are done defining the component. Why not modify the `App` component that was generated in the `-init` step to render this component?
 
