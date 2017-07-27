@@ -36,7 +36,11 @@
   * Using local storage
   * ...
 * Complete documentation of the code
-* Complete `lint` of the code
+* Complete static analysis of code:
+  * `vet`
+  * `lint`
+  * `unused`
+  * ...
 * Complete definition of:
   * Intrinsic components and their props types (React props are subtly different to `honnef.co/go/js/dom`)
   * React types like `SyntheticEvent` etc
