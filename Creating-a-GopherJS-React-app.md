@@ -113,16 +113,14 @@ Now we go ahead and continue adding to `hello_message.go`:
 // your component requires props to be specified, add this to the function
 // signature. If the props are optional, use a props pointer type.
 //
-// This function call effectively wraps a call to react.CreateElement.
+// buildHelloMessageElem is code generated to wrap a call to react.CreateElement.
 //
 // Convention is that this function is given the name of the component, HelloMessage
 // in this instance. Because this component has props, we also accept these as part
 // of the constructor.
 //
 func HelloMessage(p HelloMessageProps) *HelloMessageElem {
-	return &HelloMessageElem{
-		Element: react.CreateElement(buildHelloMessage, nil),
-	}
+	return buildHelloMessageElem(p)
 }
 
 // Step 5
