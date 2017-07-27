@@ -20,6 +20,7 @@
   * Ensure that string constants to `jsx.*` functions can actually be parsed (avoids runtime errors)
   * Ensure that arguments to `DangerouslyInnerHTML` are constant strings - think this makes sense?
   * Include an example vet rule that errors on nested of `<p>` tags (for example) - base this rule (and related others) on [permitted content rules](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements) (there is probably a formal encoding of these somewhere?)
+  * Verify that constructors return values of type `*XElem` (efficiency)
 * Investigate alternative for CSS support: https://github.com/gu-io/gu/tree/master/trees/css
 * Lifecycle explanation
   * Add another tab to the `examplesshowcase` that is a demonstration of the lifecycle of components (an outer and an inner component)
