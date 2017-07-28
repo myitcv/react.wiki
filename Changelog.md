@@ -9,7 +9,7 @@
 
 * Initial cut of [CSS](https://godoc.org/myitcv.io/react#CSS) support for core HTML components
 * **Breaking change**: refactor events to be interface based: [#53](https://github.com/myitcv/react/pull/53)
-* By kind permission of [@tj](https://twitter.com/tjholowaychuk), included a basic component-based version of his [Latency Checker](http://blog.myitcv.io/gopherjs_examples_sites/latency/) as an example
+* By kind permission of [@tjholowaychuk](https://twitter.com/tjholowaychuk), included a basic component-based version of his [Latency Checker](http://blog.myitcv.io/gopherjs_examples_sites/latency/) as an example
 * Include Github source ribbon links on all example pages for convenience
 * First cut of an [global state example app](http://blog.myitcv.io/gopherjs_examples_sites/globalstate/) that uses [`stateGen`](https://github.com/myitcv/react/tree/master/cmd/stateGen): [#61](https://github.com/myitcv/react/pull/61)
 * First cut of JSX-like support. All components needing constant blocks of HTML updated to use `jsx.HTML`, `jsx.HTMLElem` or `jsx.Markdown` (see the [latency checker for example](https://github.com/myitcv/react/blob/890c91fce3c81cc2fec2d58a78d20d8a44ff9e67/examples/sites/latency/latency.go#L78-L83)). Also includes a first cut of `reactVet` to ensure correct usage of `myitcv.io/react/jsx`:  [#65](https://github.com/myitcv/react/pull/65)
@@ -18,7 +18,7 @@
 
 * **Breaking change:** moved package to [`myitcv.io/react`](https://myitcv.io/react)
 * Use [Highlight.js](https://highlightjs.org/) to highlight code in the [examples showcase](http://blog.myitcv.io/gopherjs_examples_sites/examplesshowcase/)
-* Initial cut of support for [Preact](https://github.com/developit/preact) - thanks to [@developit](https://github.com/developit) for the pointers on `preact-compat` and [@tj](https://github.com/tj) for the initial inspiration to look into Preact. 
+* Initial cut of support for [Preact](https://github.com/developit/preact) - thanks to [@developit](https://github.com/developit) for the pointers on `preact-compat` and [@tjholowaychuk](https://twitter.com/tjholowaychuk) for the initial inspiration to look into Preact. 
 
 ### [2017-04-13](https://github.com/myitcv/react/tree/648bf1950ae20f0ad155e4faabc276252c7f3ff9) - proper props
 
