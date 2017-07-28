@@ -66,3 +66,4 @@
 
 Written based on [this diff](https://github.com/myitcv/react/compare/2b435e4552cdb6a5dceaa7db9da952c871630c7e...master)
 
+* **Breaking change**: tidy up of `myitcv.io/react` package; rename some elements (`<hr>`, `<br>`) for consistent naming
