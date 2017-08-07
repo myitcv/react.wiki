@@ -124,7 +124,7 @@ func HelloMessage(p HelloMessageProps) *HelloMessageElem {
 }
 
 // Step 5
-// Define a Render method on the component's pointer type
+// Define a Render method on the component's non-pointer type
 //
 func (r HelloMessageDef) Render() react.Element {
 	return react.Div(nil,
