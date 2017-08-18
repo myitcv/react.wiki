@@ -10,6 +10,7 @@
 * [`Latency`](http://blog.myitcv.io/gopherjs_examples_sites/latency/) - a component-based version of [TJ Holowaychuk's](http://tjholowaychuk.com/) [Latency Tools](https://latency.apex.sh/).
 * [Global State Example](http://blog.myitcv.io/gopherjs_examples_sites/globalstate/) - demonstrates the use of [`stateGen`](https://github.com/myitcv/react/tree/master/cmd/stateGen) to create a global state tree that is shared between components.
 * [Gopherize.me](http://blog.myitcv.io/gopherize.me_site/) - a GopherJS React (frontend only) version of [Ashley McNamara](https://twitter.com/ashleymcnamara) and [Mat Ryer](https://twitter.com/matryer)'s [original version](https://gopherize.me/).
+* [`present` browser client](http://blog.myitcv.io/gopherjs_examples_sites/present/) - a browser-based [`present`](http://godoc.org/golang.org/x/tools/cmd/present) equivalent for loading publicly accessible presentations
 
 Each of these examples are separate web applications, the source for which can be found [here](https://github.com/myitcv/react/tree/master/examples/sites).
 
