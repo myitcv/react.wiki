@@ -9,7 +9,11 @@
 * Move HTML element to a separate `myitcv.io/react/html`
   * Will tidy up `myitcv.io/react`
   * More inline with the fact that we're not limited to only rendering HTML with React (e.g. Native)
-* Fix `go-bindata` for present example
+* `present` example:
+  * Fix `go-bindata` or use similar approach
+  * Ensure license attribution etc is correct
+  * Rewrite Javascript from template into Go
+  * Switch from `<iframe>` approach to pure React approach
 * Work out if/how we can integrate with http://gobuffalo.io/docs/getting-started
 * Document (and at a later stage) vet that methods should be defined on a non-pointer receiver of a component. Check existing docs are accurate
 * Create components for all the HTML 5 elements https://www.w3.org/TR/html5/index.html#elements-1
