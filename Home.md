@@ -42,4 +42,4 @@ With thanks to the following for their previous work on GopherJS and related pro
 * [@shurcooL](https://github.com/shurcooL)
 * [@dominikh](https://github.com/dominikh)
 * [@mpl](https://github.com/mpl)
-* [@johanbrandhorst](https://github.com/johanbrandhorst)
+* [@johanbrandhorst](https://github.com/johanbrandhorst) - in particular see https://github.com/johanbrandhorst/grpcweb-example
