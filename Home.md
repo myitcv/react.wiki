@@ -24,6 +24,7 @@ For consumers of the package:
 
 * [Examples](https://github.com/myitcv/react/wiki/Examples)
 * [Creating a GopherJS React app](https://github.com/myitcv/react/wiki/Creating-a-GopherJS-React-app)
+* [Golang UK talk: _"Creating interactive frontend apps with GopherJS and React."_](http://blog.myitcv.io/gopherjs_examples_sites/present/?url=https://raw.githubusercontent.com/myitcv/react/master/_talks/2017/golang_uk.slide&hideAddressBar=true)
 * [Gotchas](https://github.com/myitcv/react/wiki/Gotchas) (including significant differences to the React API)
 * [Comparison with existing GopherJS React bindings and related work](https://github.com/myitcv/react/wiki/Comparison-with-existing-GopherJS-React-bindings-and-related-work)
 
