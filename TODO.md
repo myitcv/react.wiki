@@ -1,5 +1,6 @@
 ### Next
 
+* Create issues for the items in this rough TODO list
 * Get resolution on these core GopherJS issues (in order of criticalness/importance):
   * https://github.com/gopherjs/gopherjs/issues/617 - tighten up semantics of `$internalize`
   * https://github.com/gopherjs/gopherjs/issues/661 - struct value bug
