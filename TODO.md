@@ -7,7 +7,8 @@
   * https://github.com/gopherjs/gopherjs/issues/633 - explicit `*js.Object-special` struct types
   * https://github.com/gopherjs/gopherjs/issues/634 - implicit Object instantiation for `*js.Obect-special` struct types (so that we can avoid the need for [proxy types](https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36))
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
-* Move HTML element to a separate `myitcv.io/react/html`
+* Consider (and handle) https://facebook.github.io/react/blog/2017/09/08/dom-attributes-in-react-16.html
+* (Potentially) Move HTML element to a separate `myitcv.io/react/html`
   * Will tidy up `myitcv.io/react`
   * More inline with the fact that we're not limited to only rendering HTML with React (e.g. Native)
 * `present` example:
