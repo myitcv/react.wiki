@@ -10,6 +10,7 @@
 (https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36))
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
 * Consider (and handle) https://facebook.github.io/react/blog/2017/09/08/dom-attributes-in-react-16.html
+* More generically, upgrade to https://facebook.github.io/react/blog/2017/09/26/react-v16.0.html
 * (Potentially) Move HTML element to a separate `myitcv.io/react/html`
   * Will tidy up `myitcv.io/react`
   * More inline with the fact that we're not limited to only rendering HTML with React (e.g. Native)
