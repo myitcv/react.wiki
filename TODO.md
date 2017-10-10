@@ -11,6 +11,7 @@
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
 * Consider (and handle) https://facebook.github.io/react/blog/2017/09/08/dom-attributes-in-react-16.html
 * More generically, upgrade to https://facebook.github.io/react/blog/2017/09/26/react-v16.0.html
+* Handle the fact that `componentWillReceiveProps` gets called _before_ `componentShouldUpdate`; i.e. regardless of whether the props have changed or not. Therefore we are likely triggering logs of pointless method calls (when the props haven't changed)
 * (Potentially) Move HTML element to a separate `myitcv.io/react/html`
   * Will tidy up `myitcv.io/react`
   * More inline with the fact that we're not limited to only rendering HTML with React (e.g. Native)
