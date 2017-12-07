@@ -10,7 +10,7 @@ See the [Changelog](https://github.com/myitcv/react/wiki/Changelog) for notices 
 
 ### React 16
 
-As of [b382bf4b89b3dcaa3e64eef8547f4abc02f81c7b](https://github.com/myitcv/react/commit/b382bf4b89b3dcaa3e64eef8547f4abc02f81c7b) `myitcv.io/react` bundles React 16.
+As of [commit `b382bf4`](https://github.com/myitcv/react/commit/b382bf4b89b3dcaa3e64eef8547f4abc02f81c7b) `myitcv.io/react` bundles React 16.
 
 For React 15, please use the `react_15` branch.
 
