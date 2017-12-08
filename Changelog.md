@@ -1,3 +1,14 @@
+### [2017-12-08](https://github.com/myitcv/react/tree/bcaf55421745acd10f22033c3dbe6faa2215b5b5) - early Christmas present
+
+* **Breaking change**: tidy up of `myitcv.io/react` package; rename some elements (`<hr>`, `<br>`) for consistent naming
+* Added a basic [Bootstrap](https://getbootstrap.com/docs/3.3/)-based template to `reactGen`
+* Basic first cut of GopherJS-version of [`present`](https://godoc.org/golang.org/x/tools/cmd/present)
+* Upgraded to pin to GopherJS for Go 1.9 support
+* Support for `<table>` elements
+* Use our own "version" of [`setState`](https://github.com/myitcv/react/commit/a527d183c28be28afb4e41659b639bf0dcaec51e)
+* React 16 bundled by default
+* [Fragment support](https://reactjs.org/docs/fragments.html)
+
 ### [2017-05-02](https://github.com/myitcv/react/tree/2b435e4552cdb6a5dceaa7db9da952c871630c7e) - creating gophers for fun
 
 * **Breaking change**: introduction of element types to complement component definitions. See https://github.com/myitcv/react/pull/73 for more detail
@@ -64,6 +75,5 @@
 
 ### WIP - Next "release"
 
-Written based on [this diff](https://github.com/myitcv/react/compare/2b435e4552cdb6a5dceaa7db9da952c871630c7e...master)
+Written based on [this diff](https://github.com/myitcv/react/compare/bcaf55421745acd10f22033c3dbe6faa2215b5b5...master)
 
-* **Breaking change**: tidy up of `myitcv.io/react` package; rename some elements (`<hr>`, `<br>`) for consistent naming
