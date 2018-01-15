@@ -10,9 +10,6 @@
 (https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36))
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
 * Improve the process by which we `webpack` our React dependencies
-* Consider (and handle) https://facebook.github.io/react/blog/2017/09/08/dom-attributes-in-react-16.html
-* More generically, upgrade to https://facebook.github.io/react/blog/2017/09/26/react-v16.0.html
-* Implement a mechanism to restrict what elements can be passed as children to others. Build on work in https://github.com/myitcv/react/pull/101
 * Handle the fact that `componentWillReceiveProps` gets called _before_ `componentShouldUpdate`; i.e. regardless of whether the props have changed or not. Therefore we are likely triggering logs of pointless method calls (when the props haven't changed)
 * (Potentially) Move HTML element to a separate `myitcv.io/react/html`
   * Will tidy up `myitcv.io/react`
