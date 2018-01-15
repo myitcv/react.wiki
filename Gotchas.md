@@ -50,3 +50,30 @@ func (c TodoAppState) Equals(v TodoAppState) bool {
     // ...
 }
 ```
+
+### React 16 DOM attributes
+
+React 16 introduced a [change in the way that unknown DOM attributes are handled](https://reactjs.org/blog/2017/09/08/dom-attributes-in-react-16.html). Taking the example from the linked React article, if previously (i.e. React 15 and earlier) you wrote JSX with an attribute that React doesn’t recognise, React would just skip it. For example, this:
+
+```jsx
+// Your code:
+<div mycustomattribute="something" />
+```
+
+would render an empty div to the DOM with React 15:
+
+```jsx
+// React 15 output:
+<div />
+```
+
+In React 16 unknown attributes will end up in the DOM:
+
+```jsx
+// React 16 output:
+<div mycustomattribute="something" />
+```
+
+`myitcv.io/react` does **NOT** support this, ror the obvious reason that the props of the DOM elements are predefined (and hence as the caller you can't provided ad hoc, custom attributes else it would be a compile error). 
+
+Conceivably we could support this via a catch-all, `map[string]interface{}`-typed attribute on all DOM element prop types. But this feels like a bit of a back door and one that right now doesn't have anyone knocking at it. That is to say, we'll wait until this becomes a massively pressing need before changing the status quo.
