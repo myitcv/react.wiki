@@ -1,7 +1,7 @@
 ### Next
 
 * Create issues for the items in this rough TODO list
-* Remove `_vendor` to another repo - these are only development deps after all
+* Work out what to do with `_vendor`. Potentially move to another repo if they are only development deps?
 * Get resolution on these core GopherJS issues (in order of criticalness/importance):
   * https://github.com/gopherjs/gopherjs/issues/617 - tighten up semantics of `$internalize`
   * https://github.com/gopherjs/gopherjs/issues/661 - struct value bug
