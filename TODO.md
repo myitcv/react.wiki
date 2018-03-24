@@ -10,6 +10,7 @@
   * https://github.com/gopherjs/gopherjs/issues/634 - implicit Object instantiation for `*js.Obect-special` struct types (so that we can avoid the need for [proxy types]
 (https://github.com/myitcv/react/blob/c336a0f015a717172fe23f04ac441b982c9252db/gen_PProps_reactGen.go#L16-L36))
   * https://github.com/gopherjs/gopherjs/issues/186 - truly minimal JS output
+* Add support for `data-*` and `aria-*` attributes on elements
 * Add support for deleting generated files for components that no longer exist (i.e. the situation that arises when we rename/delete a component)
 * Improve the process by which we `webpack` our React dependencies
 * Handle the fact that `componentWillReceiveProps` gets called _before_ `componentShouldUpdate`; i.e. regardless of whether the props have changed or not. Therefore we are likely triggering logs of pointless method calls (when the props haven't changed)
