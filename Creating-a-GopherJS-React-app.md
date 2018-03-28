@@ -63,7 +63,7 @@ Now that we have a good starting point, let's assume we want to create a variant
 ```go
 // hello_message.go
 
-package hellomessage
+package main
 
 import (
 	"myitcv.io/react"
