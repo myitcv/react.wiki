@@ -95,7 +95,7 @@ type HelloMessageState struct {
 }
 ```
 
-With those definitions in place, we can now use the code generator to generate lots of helper code. We do soin the same directory as the component itself:
+With those definitions in place, we can now use the code generator to generate lots of helper code. We do so in the same directory as the component itself:
 
 ```bash
 go generate
