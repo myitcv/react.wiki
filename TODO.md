@@ -1,6 +1,7 @@
 ### Next
 
 * Create issues for the items in this rough TODO list
+* Upgrade to use Bootstrap 4
 * Ensure that examples on blog and wiki remain current/runnable
 * Work out what to do with `_vendor`. Potentially move to another repo if they are only development deps?
 * Get resolution on these core GopherJS issues (in order of criticalness/importance):
