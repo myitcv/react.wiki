@@ -1,6 +1,7 @@
 ### Next
 
 * Create issues for the items in this rough TODO list
+* Investigate https://material.io/components/web/catalog/
 * Work out what to do in response to https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html
 * Upgrade to use Bootstrap 4
 * Ensure that examples on blog and wiki remain current/runnable
