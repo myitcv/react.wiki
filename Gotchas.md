@@ -77,3 +77,9 @@ In React 16 unknown attributes will end up in the DOM:
 `myitcv.io/react` does **NOT** support this, ror the obvious reason that the props of the DOM elements are predefined (and hence as the caller you can't provided ad hoc, custom attributes else it would be a compile error). 
 
 Conceivably we could support this via a catch-all, `map[string]interface{}`-typed attribute on all DOM element prop types. But this feels like a bit of a back door and one that right now doesn't have anyone knocking at it. That is to say, we'll wait until this becomes a massively pressing need before changing the status quo.
+
+### React 16
+
+As of [commit `b382bf4`](https://github.com/myitcv/react/commit/b382bf4b89b3dcaa3e64eef8547f4abc02f81c7b) `myitcv.io/react` bundles React 16.
+
+For React 15, please use the `react_15` branch.
