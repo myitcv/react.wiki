@@ -77,3 +77,7 @@
 
 Written based on [this diff](https://github.com/myitcv/react/compare/bcaf55421745acd10f22033c3dbe6faa2215b5b5...master)
 
+* The ability to write `Render()` methods with specific return types (as opposed to `react.Element`). This then allows us to constraint the types of children a component can accept, e.g. `Ul` require that its children implement [`RendersLi`](https://godoc.org/myitcv.io/react#Ul).
+* Support for `data-*` and `aria-*` attributes
+* Added the [Syntax Viewer](https://blog.myitcv.io/gopherjs_examples_sites/syntaxviewer/) example
+* Initial cut of `coreGen` to automate the coding of the `myitcv.io/react` core elements
