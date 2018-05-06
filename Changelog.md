@@ -1,3 +1,11 @@
+### [2018-05-06](https://github.com/myitcv/react/tree/ef032a4be917529efafec8b459ca4192de13a503) - newborn
+
+* The ability to write `Render()` methods with specific return types (as opposed to `react.Element`). This then allows us to constraint the types of children a component can accept, e.g. `Ul` require that its children implement [`RendersLi`](https://godoc.org/myitcv.io/react#Ul).
+* Support for `data-*` and `aria-*` attributes
+* Added the [Syntax Viewer](https://blog.myitcv.io/gopherjs_examples_sites/syntaxviewer/) example
+* Initial cut of `coreGen` to automate the coding of the `myitcv.io/react` core elements
+
+
 ### [2017-12-08](https://github.com/myitcv/react/tree/bcaf55421745acd10f22033c3dbe6faa2215b5b5) - early Christmas present
 
 * **Breaking change**: tidy up of `myitcv.io/react` package; rename some elements (`<hr>`, `<br>`) for consistent naming
@@ -75,9 +83,5 @@
 
 ### WIP - Next "release"
 
-Written based on [this diff](https://github.com/myitcv/react/compare/bcaf55421745acd10f22033c3dbe6faa2215b5b5...master)
+Written based on [this diff](https://github.com/myitcv/react/compare/ef032a4be917529efafec8b459ca4192de13a503...master)
 
-* The ability to write `Render()` methods with specific return types (as opposed to `react.Element`). This then allows us to constraint the types of children a component can accept, e.g. `Ul` require that its children implement [`RendersLi`](https://godoc.org/myitcv.io/react#Ul).
-* Support for `data-*` and `aria-*` attributes
-* Added the [Syntax Viewer](https://blog.myitcv.io/gopherjs_examples_sites/syntaxviewer/) example
-* Initial cut of `coreGen` to automate the coding of the `myitcv.io/react` core elements
