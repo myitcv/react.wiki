@@ -1,2 +1,2 @@
-#### **[[Hello]]**
-#### **[[Something else]]**
+#### **[[Hello|blah-Hello]]**
+#### **[[Something else|blah-Something-else]]**
