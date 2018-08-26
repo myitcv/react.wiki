@@ -1,1 +1,1 @@
-My sidebar
+[[Hello]]
