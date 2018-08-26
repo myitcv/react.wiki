@@ -1,3 +1,5 @@
+# PAGE HAS MOVED TO https://github.com/myitcv/x/blob/master/react/_doc/general_design.md
+
 ### Terminology
 
 * **Component** - a type and corresponding method set definition; this is equivalent to a React component, e.g. the `HelloMessage` component is defined by the type [`HelloMessageDef`](https://godoc.org/myitcv.io/react/examples/hellomessage#HelloMessageDef) and corresponding method set defined on `*HelloMessageDef`
