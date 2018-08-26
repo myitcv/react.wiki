@@ -1,2 +1,4 @@
-**[[Hello]]**<hr/>
-**[[Something-else]]**<hr/>
+|Page|
+|---|
+|**[[Hello]]**|
+|**[[Something-else]]**|
