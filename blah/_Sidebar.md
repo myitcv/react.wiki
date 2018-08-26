@@ -1,2 +1,2 @@
-**[[Hello]]**<br/>
-**[[Something-else]]**<br/>
+**[[Hello]]**<hr/>
+**[[Something-else]]**<hr/>
