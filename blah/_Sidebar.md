@@ -1,4 +1,2 @@
-|Page|
-|---|
-|**[[Hello]]**|
-|**[[Something-else]]**|
+* **[[Hello]]**
+* **[[Something-else]]**
