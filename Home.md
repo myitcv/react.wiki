@@ -1,3 +1,5 @@
+# PAGE HAS MOVED TO https://github.com/myitcv/x/blob/master/react/_doc/README.md
+
 ### About
 
 [`myitcv.io/react`](https://godoc.org/myitcv.io/react) is a set of [GopherJS](http://www.gopherjs.org/) bindings for Facebook's [React](https://facebook.github.io/react/), a Javascript library for building user interfaces.
