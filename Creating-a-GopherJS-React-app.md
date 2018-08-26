@@ -1,3 +1,5 @@
+# PAGE HAS MOVED TO https://github.com/myitcv/x/blob/master/react/_doc/creating_app.md
+
 This wiki article has also been written up in a [blog post](http://blog.myitcv.io/2017/04/16/myitcv.io_react-gopherjs-bindings-for-react.html)
 
 ### Initial setup
