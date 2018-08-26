@@ -1,3 +1,5 @@
+# PAGE HAS MOVED TO https://github.com/myitcv/x/blob/master/react/_doc/changelog.md
+
 ### [2018-05-06](https://github.com/myitcv/react/tree/ef032a4be917529efafec8b459ca4192de13a503) - newborn
 
 * The ability to write `Render()` methods with specific return types (as opposed to `react.Element`). This then allows us to constraint the types of children a component can accept, e.g. `Ul` require that its children implement [`RendersLi`](https://godoc.org/myitcv.io/react#Ul).
