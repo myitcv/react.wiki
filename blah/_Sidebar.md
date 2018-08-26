@@ -1,2 +1,2 @@
-1 [[Hello]]
+1. [[Hello]]
 + [[Something-else]]
