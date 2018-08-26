@@ -1,3 +1,5 @@
+# PAGE HAS MOVED TO https://github.com/myitcv/x/blob/master/react/_doc/code_generator_design.md
+
 ### Design
 
 ![](https://s3-eu-west-1.amazonaws.com/github.com.myitcv.gopherjs/reactGenv2.png)
