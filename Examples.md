@@ -1,3 +1,5 @@
+# PAGE HAS MOVED TO https://github.com/myitcv/x/blob/master/react/_doc/examples.md
+
 ### Live Examples
 
 * [Examples Showcase](https://blog.myitcv.io/gopherjs_examples_sites/examplesshowcase/) - contains all the examples found in `myitcv.io/react/examples/...`
