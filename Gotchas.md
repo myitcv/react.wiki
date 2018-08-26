@@ -1,3 +1,5 @@
+# PAGE HAS MOVED TO https://github.com/myitcv/x/blob/master/react/_doc/gotchas.md
+
 ### `SetState(...)` updates `State()` synchronously
 
 [`setState` in ReactJS](https://facebook.github.io/react/docs/react-component.html#setstate) is defined as follows:
