@@ -1,3 +1,5 @@
+# PAGE HAS MOVED TO https://github.com/myitcv/x/blob/master/react/_doc/todo.md
+
 ### Next
 
 * Create issues for the items in this rough TODO list
